@@ -1,0 +1,270 @@
+{
+  "corpus": {
+    "source": "COCO val2017",
+    "annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+    "instances_per_image": 1,
+    "selection_seed": 67020261205,
+    "bins_by_fraction": [
+      {
+        "name": "small",
+        "lower": 0.01,
+        "upper": 0.05
+      },
+      {
+        "name": "medium",
+        "lower": 0.05,
+        "upper": 0.15
+      },
+      {
+        "name": "large",
+        "lower": 0.15,
+        "upper": 0.3
+      }
+    ],
+    "sources": 3570,
+    "evaluation": 3510,
+    "development": 60,
+    "new": 3270,
+    "generative_per_source": 12,
+    "conventional_per_source": 11,
+    "references": 3570,
+    "total_images": 85680
+  },
+  "preprocessing": {
+    "long_edge": 1024,
+    "pad_multiple": 64,
+    "mask_dilation_pixels": 0,
+    "mask_feather_pixels": 0,
+    "image_resampling": "lanczos",
+    "mask_resampling": "nearest",
+    "compositing": "binary_mask_exact_original_outside"
+  },
+  "generators": {
+    "sdxl": {
+      "model_id": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+      "model_revision": "115134f363124c53c7d878647567d04daf26e41e",
+      "torch_dtype": "float16",
+      "variant": "fp16",
+      "num_inference_steps": 20,
+      "guidance_scale": 8.0,
+      "strength": 0.99,
+      "add_watermarker": false,
+      "effective_steps": 19,
+      "negative_prompt": ""
+    },
+    "flux_fill": {
+      "model_id": "black-forest-labs/FLUX.1-Fill-dev",
+      "model_revision": "7326a96224b2513681b5d97281c83af967926bb6",
+      "torch_dtype": "bfloat16",
+      "num_inference_steps": 50,
+      "guidance_scale": 30.0,
+      "max_sequence_length": 512,
+      "quantization": null,
+      "offload": false,
+      "effective_steps": 50
+    }
+  },
+  "conventional_edits": {
+    "noise_seed": 67020261130,
+    "noise_policy": "One deterministic RGB standard-normal field per source, shared across noise strengths.",
+    "gaussian_blur": {
+      "sigmas_pixels": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "boundary_mode": "reflect",
+      "truncate": 4.0
+    },
+    "jpeg": {
+      "qualities": [
+        95,
+        75,
+        50
+      ],
+      "subsampling": 2,
+      "optimize": false,
+      "progressive": false,
+      "block_alignment": "full_reference_origin"
+    },
+    "gaussian_noise": {
+      "sigmas_255": [
+        2.0,
+        5.0,
+        10.0,
+        50,
+        255
+      ],
+      "mean": 0.0,
+      "channels": "independent_RGB",
+      "clipping": [
+        0,
+        255
+      ]
+    }
+  },
+  "AEROBLADE": {
+    "repository": "https://github.com/jonasricker/aeroblade.git",
+    "commit": "50fc2b22c929fdc481757adc4bc81bf98d36f9fc",
+    "metric": "lpips_vgg_2",
+    "score": "maximum_negative_reconstruction_distance_across_autoencoders",
+    "preprocessing": "native_processed_reference_resolution_edge_pad_to_multiple_8_then_crop_reconstruction",
+    "reconstruction_seed": 1,
+    "seed_policy": "reset_per_image_for_paired_reference_and_edits",
+    "precision": "float16_autoencoders_float32_lpips",
+    "reconstruction_quantization": "uint8_truncate_via_torchvision_to_pil_image",
+    "autoencoders": [
+      {
+        "name": "sd1",
+        "repository": "CompVis/stable-diffusion-v1-1",
+        "revision": "574555a657f0c8d6e970a02c7e095e9d4220dcbf",
+        "subfolder": "vae",
+        "variant": "fp16",
+        "class": "AutoencoderKL"
+      },
+      {
+        "name": "sd2",
+        "repository": "sd2-community/stable-diffusion-2-base",
+        "original_repository": "stabilityai/stable-diffusion-2-base",
+        "revision": "f5bc1bd97485577aa0b946fa8a9004e2ec147402",
+        "subfolder": "vae",
+        "variant": "fp16",
+        "class": "AutoencoderKL"
+      },
+      {
+        "name": "kd21",
+        "repository": "kandinsky-community/kandinsky-2-1",
+        "revision": "04b366659663bf60deacb96fd3e38f1cb39a3be4",
+        "subfolder": "movq",
+        "variant": null,
+        "class": "VQModel"
+      }
+    ]
+  },
+  "RDD": {
+    "models": [
+      {
+        "name": "sd14",
+        "repository": "CompVis/stable-diffusion-v1-4",
+        "revision": "133a221b8aa7292a167afc5127cb63fb5005638b",
+        "variant": "fp16",
+        "latent_long_edge": 512
+      },
+      {
+        "name": "sd2",
+        "repository": "sd2-community/stable-diffusion-2-base",
+        "revision": "f5bc1bd97485577aa0b946fa8a9004e2ec147402",
+        "variant": "fp16",
+        "latent_long_edge": 512
+      },
+      {
+        "name": "minisd",
+        "repository": "lambda/miniSD-diffusers",
+        "revision": "26ed8a9bfbf76f46a6cf60517dde321f900c44ce",
+        "variant": null,
+        "latent_long_edge": 256
+      }
+    ],
+    "image_branch": {
+      "resolution": "native processed reference, long edge 1024",
+      "rotation_degrees": 90,
+      "rotation_coefficient": 0.5,
+      "blur_kernel": 3,
+      "blur_sigma": 0.8,
+      "distance": "full VGG LPIPS",
+      "posterior": "mean",
+      "reconstruction": "continuous clamped float tensor; no PNG quantization",
+      "padding": "replicate right and bottom to a multiple of eight, crop decoded image back"
+    },
+    "latent_branch": {
+      "timestep_fraction": 0.05,
+      "noise_samples_per_seed": 16,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "noise_batch_size": 4,
+      "prompt": "",
+      "guidance_scale": 1.0,
+      "noise_distribution": "standard Gaussian",
+      "preprocessing": "bilinear antialiased full-frame resize preserving aspect ratio to each model's latent_long_edge, then edge pad to multiple of eight; no crop",
+      "metric": "RGB RMSE between clamped VAE-decoded predicted and true noise, both divided by VAE scaling_factor before decoding",
+      "rotation_pairing": "rotate the identical Gaussian field with the latent",
+      "source_pairing": "fixed CPU noise seed per source and detector replicate, shared across all edits"
+    },
+    "ensemble": "Average S_image across the three models; average S_latent across the three models for each seed; compute -mean(S_image)*mean(S_latent)**2 per seed; average final scores across seeds.",
+    "score_direction": "Higher means stronger AI evidence; negative of the paper's reconstruction-based combined score.",
+    "precision": "float16 networks; float32 LPIPS and metric reductions; TF32 disabled"
+  },
+  "RIGID": {
+    "official_repository": "IBM/RIGID",
+    "official_revision": "55af3cc2dc17f1f47aaba4720195eaca10226ca4",
+    "backbone_repository": "facebookresearch/dinov2",
+    "backbone_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "backbone": "dinov2_vitl14",
+    "checkpoint_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitl14/dinov2_vitl14_pretrain.pth",
+    "input_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "noise_intensity": 0.05,
+    "noise_space": "ImageNet-normalized RGB after full-frame bilinear PIL resize; no clipping after noise",
+    "precision": "float32; TF32 disabled",
+    "primary_seed": 100,
+    "seed_policy": "SHA256 of source ID and detector seed; local CUDA generator; same noise field for all source variants",
+    "score": "1 - cosine similarity; higher means stronger AI evidence",
+    "checkpoint_sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+  },
+  "local_consistency": {
+    "VAE_order": [
+      "sdxl",
+      "flux"
+    ],
+    "models": {
+      "sdxl": {
+        "model_id": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+        "revision": "115134f363124c53c7d878647567d04daf26e41e",
+        "dtype": "float16",
+        "variant": "fp16"
+      },
+      "flux": {
+        "model_id": "black-forest-labs/FLUX.1-Fill-dev",
+        "revision": "7326a96224b2513681b5d97281c83af967926bb6",
+        "dtype": "bfloat16",
+        "variant": null
+      }
+    },
+    "reconstruction_seed": 1,
+    "feature": "DINOv2 ViT-L/14 raw block 16 CLS",
+    "geometry": {
+      "native_crop_size": 224,
+      "native_crop_stride": 112,
+      "batch_size": 4
+    },
+    "moments": {
+      "clean_reference_mean": [
+        -0.007625613609949748,
+        -0.0014386842648188272
+      ],
+      "clean_reference_population_std": [
+        0.003975614565295215,
+        0.0010021375513468871
+      ],
+      "fitting_reference_count": 60
+    },
+    "score": "Compute the maximum cosine similarity minus one per VAE, standardize with the corresponding reference moments and return the larger value."
+  },
+  "inference_statistics": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 67020261206,
+    "unit": "Resample photographs within each area group, keeping all variants together."
+  }
+}

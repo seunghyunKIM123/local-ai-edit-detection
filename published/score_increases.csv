@@ -1,0 +1,1289 @@
+cohort,area,sources,method,generator,condition,increased,tied,fraction_increased
+Full,all,3570,AEROBLADE,sdxl,class_retaining,1970,113,0.5518207282913166
+Full,all,3570,AEROBLADE,sdxl,class_changing,2026,110,0.5675070028011204
+Full,all,3570,AEROBLADE,sdxl,color_change,1977,123,0.553781512605042
+Full,all,3570,AEROBLADE,sdxl,material_change,1988,109,0.5568627450980392
+Full,all,3570,AEROBLADE,sdxl,pattern_change,2035,107,0.5700280112044818
+Full,all,3570,AEROBLADE,sdxl,object_removal,1456,101,0.40784313725490196
+Full,all,3570,AEROBLADE,flux_fill,class_retaining,1888,156,0.5288515406162465
+Full,all,3570,AEROBLADE,flux_fill,class_changing,1743,166,0.48823529411764705
+Full,all,3570,AEROBLADE,flux_fill,color_change,2233,137,0.6254901960784314
+Full,all,3570,AEROBLADE,flux_fill,material_change,1486,110,0.4162464985994398
+Full,all,3570,AEROBLADE,flux_fill,pattern_change,1467,128,0.41092436974789914
+Full,all,3570,AEROBLADE,flux_fill,object_removal,1452,142,0.40672268907563025
+Full,all,3570,AEROBLADE,none,blur_s1,3562,2,0.9977591036414566
+Full,all,3570,AEROBLADE,none,blur_s2,3558,1,0.9966386554621849
+Full,all,3570,AEROBLADE,none,blur_s4,3547,5,0.9935574229691877
+Full,all,3570,AEROBLADE,none,noise_s2,13,289,0.0036414565826330533
+Full,all,3570,AEROBLADE,none,noise_s5,0,20,0.0
+Full,all,3570,AEROBLADE,none,noise_s10,0,1,0.0
+Full,all,3570,AEROBLADE,none,jpeg_q95,110,645,0.03081232492997199
+Full,all,3570,AEROBLADE,none,jpeg_q75,394,217,0.1103641456582633
+Full,all,3570,AEROBLADE,none,jpeg_q50,445,124,0.12464985994397759
+Full,all,3570,AEROBLADE,none,noise_s50,0,0,0.0
+Full,all,3570,AEROBLADE,none,noise_s255,0,0,0.0
+Full,all,3570,RDD,sdxl,class_retaining,1916,0,0.5366946778711484
+Full,all,3570,RDD,sdxl,class_changing,2061,0,0.5773109243697478
+Full,all,3570,RDD,sdxl,color_change,1859,0,0.5207282913165266
+Full,all,3570,RDD,sdxl,material_change,2027,0,0.5677871148459384
+Full,all,3570,RDD,sdxl,pattern_change,1831,0,0.5128851540616246
+Full,all,3570,RDD,sdxl,object_removal,2171,0,0.6081232492997198
+Full,all,3570,RDD,flux_fill,class_retaining,1178,0,0.3299719887955182
+Full,all,3570,RDD,flux_fill,class_changing,1328,0,0.3719887955182073
+Full,all,3570,RDD,flux_fill,color_change,1163,0,0.3257703081232493
+Full,all,3570,RDD,flux_fill,material_change,1364,0,0.38207282913165264
+Full,all,3570,RDD,flux_fill,pattern_change,1072,0,0.3002801120448179
+Full,all,3570,RDD,flux_fill,object_removal,1260,0,0.35294117647058826
+Full,all,3570,RDD,none,blur_s1,2921,0,0.8182072829131652
+Full,all,3570,RDD,none,blur_s2,2958,0,0.8285714285714286
+Full,all,3570,RDD,none,blur_s4,2836,0,0.7943977591036414
+Full,all,3570,RDD,none,noise_s2,951,0,0.26638655462184874
+Full,all,3570,RDD,none,noise_s5,528,0,0.14789915966386555
+Full,all,3570,RDD,none,noise_s10,438,0,0.1226890756302521
+Full,all,3570,RDD,none,jpeg_q95,1623,0,0.4546218487394958
+Full,all,3570,RDD,none,jpeg_q75,1255,0,0.35154061624649857
+Full,all,3570,RDD,none,jpeg_q50,900,0,0.25210084033613445
+Full,all,3570,RDD,none,noise_s50,1715,0,0.4803921568627451
+Full,all,3570,RDD,none,noise_s255,2783,0,0.7795518207282913
+Full,all,3570,RIGID,sdxl,class_retaining,2399,0,0.6719887955182073
+Full,all,3570,RIGID,sdxl,class_changing,2592,2,0.7260504201680672
+Full,all,3570,RIGID,sdxl,color_change,2387,0,0.6686274509803921
+Full,all,3570,RIGID,sdxl,material_change,2478,0,0.6941176470588235
+Full,all,3570,RIGID,sdxl,pattern_change,2367,0,0.6630252100840336
+Full,all,3570,RIGID,sdxl,object_removal,2645,0,0.7408963585434174
+Full,all,3570,RIGID,flux_fill,class_retaining,1926,0,0.5394957983193277
+Full,all,3570,RIGID,flux_fill,class_changing,2074,0,0.580952380952381
+Full,all,3570,RIGID,flux_fill,color_change,1894,0,0.5305322128851541
+Full,all,3570,RIGID,flux_fill,material_change,1885,0,0.5280112044817927
+Full,all,3570,RIGID,flux_fill,pattern_change,1841,0,0.515686274509804
+Full,all,3570,RIGID,flux_fill,object_removal,2115,0,0.592436974789916
+Full,all,3570,RIGID,none,blur_s1,2541,0,0.711764705882353
+Full,all,3570,RIGID,none,blur_s2,2750,0,0.7703081232492998
+Full,all,3570,RIGID,none,blur_s4,3022,0,0.8464985994397759
+Full,all,3570,RIGID,none,noise_s2,1567,5,0.43893557422969187
+Full,all,3570,RIGID,none,noise_s5,1293,2,0.3621848739495798
+Full,all,3570,RIGID,none,noise_s10,1257,0,0.3521008403361345
+Full,all,3570,RIGID,none,jpeg_q95,1580,2,0.4425770308123249
+Full,all,3570,RIGID,none,jpeg_q75,1493,2,0.4182072829131653
+Full,all,3570,RIGID,none,jpeg_q50,1578,0,0.44201680672268906
+Full,all,3570,RIGID,none,noise_s50,2275,0,0.6372549019607843
+Full,all,3570,RIGID,none,noise_s255,2340,0,0.6554621848739496
+Full,all,3570,SDXL VAE,sdxl,class_retaining,3011,5,0.8434173669467787
+Full,all,3570,SDXL VAE,sdxl,class_changing,3013,5,0.8439775910364146
+Full,all,3570,SDXL VAE,sdxl,color_change,3002,6,0.8408963585434174
+Full,all,3570,SDXL VAE,sdxl,material_change,3013,6,0.8439775910364146
+Full,all,3570,SDXL VAE,sdxl,pattern_change,3032,6,0.8492997198879552
+Full,all,3570,SDXL VAE,sdxl,object_removal,2947,6,0.8254901960784313
+Full,all,3570,SDXL VAE,flux_fill,class_retaining,2640,7,0.7394957983193278
+Full,all,3570,SDXL VAE,flux_fill,class_changing,2586,8,0.7243697478991596
+Full,all,3570,SDXL VAE,flux_fill,color_change,2606,8,0.7299719887955182
+Full,all,3570,SDXL VAE,flux_fill,material_change,2618,6,0.7333333333333333
+Full,all,3570,SDXL VAE,flux_fill,pattern_change,2516,7,0.7047619047619048
+Full,all,3570,SDXL VAE,flux_fill,object_removal,2548,5,0.7137254901960784
+Full,all,3570,SDXL VAE,none,blur_s1,1143,7,0.32016806722689073
+Full,all,3570,SDXL VAE,none,blur_s2,1411,5,0.3952380952380952
+Full,all,3570,SDXL VAE,none,blur_s4,1756,7,0.4918767507002801
+Full,all,3570,SDXL VAE,none,noise_s2,2131,8,0.5969187675070028
+Full,all,3570,SDXL VAE,none,noise_s5,2243,10,0.6282913165266106
+Full,all,3570,SDXL VAE,none,noise_s10,2310,7,0.6470588235294118
+Full,all,3570,SDXL VAE,none,jpeg_q95,2391,9,0.6697478991596638
+Full,all,3570,SDXL VAE,none,jpeg_q75,2550,6,0.7142857142857143
+Full,all,3570,SDXL VAE,none,jpeg_q50,2412,7,0.6756302521008404
+Full,all,3570,SDXL VAE,none,noise_s50,2301,6,0.6445378151260505
+Full,all,3570,SDXL VAE,none,noise_s255,1552,4,0.434733893557423
+Full,all,3570,FLUX VAE,sdxl,class_retaining,2379,6,0.6663865546218487
+Full,all,3570,FLUX VAE,sdxl,class_changing,2376,6,0.6655462184873949
+Full,all,3570,FLUX VAE,sdxl,color_change,2351,7,0.6585434173669468
+Full,all,3570,FLUX VAE,sdxl,material_change,2351,7,0.6585434173669468
+Full,all,3570,FLUX VAE,sdxl,pattern_change,2342,8,0.6560224089635854
+Full,all,3570,FLUX VAE,sdxl,object_removal,2306,6,0.6459383753501401
+Full,all,3570,FLUX VAE,flux_fill,class_retaining,3017,6,0.8450980392156863
+Full,all,3570,FLUX VAE,flux_fill,class_changing,3073,6,0.8607843137254902
+Full,all,3570,FLUX VAE,flux_fill,color_change,3001,7,0.8406162464985995
+Full,all,3570,FLUX VAE,flux_fill,material_change,3078,6,0.8621848739495799
+Full,all,3570,FLUX VAE,flux_fill,pattern_change,3017,6,0.8450980392156863
+Full,all,3570,FLUX VAE,flux_fill,object_removal,3012,6,0.8436974789915966
+Full,all,3570,FLUX VAE,none,blur_s1,1886,7,0.5282913165266107
+Full,all,3570,FLUX VAE,none,blur_s2,2552,6,0.7148459383753502
+Full,all,3570,FLUX VAE,none,blur_s4,2574,6,0.7210084033613445
+Full,all,3570,FLUX VAE,none,noise_s2,1939,6,0.5431372549019607
+Full,all,3570,FLUX VAE,none,noise_s5,1725,6,0.4831932773109244
+Full,all,3570,FLUX VAE,none,noise_s10,1607,8,0.450140056022409
+Full,all,3570,FLUX VAE,none,jpeg_q95,2381,6,0.6669467787114846
+Full,all,3570,FLUX VAE,none,jpeg_q75,2336,7,0.6543417366946779
+Full,all,3570,FLUX VAE,none,jpeg_q50,2008,6,0.5624649859943978
+Full,all,3570,FLUX VAE,none,noise_s50,1339,6,0.3750700280112045
+Full,all,3570,FLUX VAE,none,noise_s255,1043,6,0.29215686274509806
+Full,all,3570,Both raw,sdxl,class_retaining,2402,10,0.6728291316526611
+Full,all,3570,Both raw,sdxl,class_changing,2412,11,0.6756302521008404
+Full,all,3570,Both raw,sdxl,color_change,2375,12,0.665266106442577
+Full,all,3570,Both raw,sdxl,material_change,2382,12,0.6672268907563025
+Full,all,3570,Both raw,sdxl,pattern_change,2377,13,0.6658263305322129
+Full,all,3570,Both raw,sdxl,object_removal,2337,11,0.6546218487394958
+Full,all,3570,Both raw,flux_fill,class_retaining,3012,10,0.8436974789915966
+Full,all,3570,Both raw,flux_fill,class_changing,3068,11,0.8593837535014006
+Full,all,3570,Both raw,flux_fill,color_change,2997,12,0.8394957983193277
+Full,all,3570,Both raw,flux_fill,material_change,3073,11,0.8607843137254902
+Full,all,3570,Both raw,flux_fill,pattern_change,3012,10,0.8436974789915966
+Full,all,3570,Both raw,flux_fill,object_removal,3006,11,0.8420168067226891
+Full,all,3570,Both raw,none,blur_s1,1882,12,0.527170868347339
+Full,all,3570,Both raw,none,blur_s2,2548,10,0.7137254901960784
+Full,all,3570,Both raw,none,blur_s4,2568,11,0.719327731092437
+Full,all,3570,Both raw,none,noise_s2,1936,11,0.542296918767507
+Full,all,3570,Both raw,none,noise_s5,1723,11,0.4826330532212885
+Full,all,3570,Both raw,none,noise_s10,1604,13,0.4492997198879552
+Full,all,3570,Both raw,none,jpeg_q95,2375,11,0.665266106442577
+Full,all,3570,Both raw,none,jpeg_q75,2332,12,0.6532212885154062
+Full,all,3570,Both raw,none,jpeg_q50,2004,11,0.561344537815126
+Full,all,3570,Both raw,none,noise_s50,1336,11,0.3742296918767507
+Full,all,3570,Both raw,none,noise_s255,1041,9,0.2915966386554622
+Full,all,3570,Both standardized,sdxl,class_retaining,2913,7,0.8159663865546218
+Full,all,3570,Both standardized,sdxl,class_changing,2944,7,0.8246498599439775
+Full,all,3570,Both standardized,sdxl,color_change,2902,8,0.8128851540616246
+Full,all,3570,Both standardized,sdxl,material_change,2917,8,0.8170868347338935
+Full,all,3570,Both standardized,sdxl,pattern_change,2916,9,0.8168067226890756
+Full,all,3570,Both standardized,sdxl,object_removal,2863,9,0.8019607843137255
+Full,all,3570,Both standardized,flux_fill,class_retaining,2894,7,0.8106442577030812
+Full,all,3570,Both standardized,flux_fill,class_changing,2937,8,0.8226890756302521
+Full,all,3570,Both standardized,flux_fill,color_change,2851,11,0.7985994397759104
+Full,all,3570,Both standardized,flux_fill,material_change,2932,8,0.8212885154061624
+Full,all,3570,Both standardized,flux_fill,pattern_change,2866,9,0.8028011204481793
+Full,all,3570,Both standardized,flux_fill,object_removal,2877,8,0.8058823529411765
+Full,all,3570,Both standardized,none,blur_s1,1392,11,0.3899159663865546
+Full,all,3570,Both standardized,none,blur_s2,1898,6,0.5316526610644258
+Full,all,3570,Both standardized,none,blur_s4,2062,8,0.5775910364145658
+Full,all,3570,Both standardized,none,noise_s2,1982,11,0.5551820728291317
+Full,all,3570,Both standardized,none,noise_s5,1929,13,0.5403361344537815
+Full,all,3570,Both standardized,none,noise_s10,1940,12,0.5434173669467787
+Full,all,3570,Both standardized,none,jpeg_q95,2406,12,0.6739495798319328
+Full,all,3570,Both standardized,none,jpeg_q75,2490,9,0.6974789915966386
+Full,all,3570,Both standardized,none,jpeg_q50,2221,10,0.6221288515406163
+Full,all,3570,Both standardized,none,noise_s50,1923,8,0.5386554621848739
+Full,all,3570,Both standardized,none,noise_s255,1261,6,0.3532212885154062
+Full,small,1846,AEROBLADE,sdxl,class_retaining,748,94,0.40520043336944744
+Full,small,1846,AEROBLADE,sdxl,class_changing,760,94,0.41170097508125675
+Full,small,1846,AEROBLADE,sdxl,color_change,747,111,0.40465872156013
+Full,small,1846,AEROBLADE,sdxl,material_change,755,90,0.40899241603466957
+Full,small,1846,AEROBLADE,sdxl,pattern_change,751,93,0.4068255687973998
+Full,small,1846,AEROBLADE,sdxl,object_removal,542,82,0.29360780065005415
+Full,small,1846,AEROBLADE,flux_fill,class_retaining,930,128,0.5037919826652221
+Full,small,1846,AEROBLADE,flux_fill,class_changing,857,142,0.46424702058504874
+Full,small,1846,AEROBLADE,flux_fill,color_change,1149,104,0.6224268689057422
+Full,small,1846,AEROBLADE,flux_fill,material_change,760,92,0.41170097508125675
+Full,small,1846,AEROBLADE,flux_fill,pattern_change,644,100,0.3488624052004334
+Full,small,1846,AEROBLADE,flux_fill,object_removal,752,113,0.40736728060671723
+Full,small,1846,AEROBLADE,none,blur_s1,1839,2,0.9962080173347779
+Full,small,1846,AEROBLADE,none,blur_s2,1835,1,0.9940411700975081
+Full,small,1846,AEROBLADE,none,blur_s4,1825,4,0.9886240520043337
+Full,small,1846,AEROBLADE,none,noise_s2,12,282,0.0065005417118093175
+Full,small,1846,AEROBLADE,none,noise_s5,0,20,0.0
+Full,small,1846,AEROBLADE,none,noise_s10,0,1,0.0
+Full,small,1846,AEROBLADE,none,jpeg_q95,43,567,0.023293607800650054
+Full,small,1846,AEROBLADE,none,jpeg_q75,141,185,0.07638136511375948
+Full,small,1846,AEROBLADE,none,jpeg_q50,150,104,0.08125677139761647
+Full,small,1846,AEROBLADE,none,noise_s50,0,0,0.0
+Full,small,1846,AEROBLADE,none,noise_s255,0,0,0.0
+Full,small,1846,RDD,sdxl,class_retaining,966,0,0.52329360780065
+Full,small,1846,RDD,sdxl,class_changing,1041,0,0.5639219934994583
+Full,small,1846,RDD,sdxl,color_change,947,0,0.5130010834236186
+Full,small,1846,RDD,sdxl,material_change,1021,0,0.5530877573131094
+Full,small,1846,RDD,sdxl,pattern_change,954,0,0.5167930660888408
+Full,small,1846,RDD,sdxl,object_removal,1068,0,0.5785482123510293
+Full,small,1846,RDD,flux_fill,class_retaining,683,0,0.36998916576381363
+Full,small,1846,RDD,flux_fill,class_changing,727,0,0.3938244853737812
+Full,small,1846,RDD,flux_fill,color_change,647,0,0.3504875406283857
+Full,small,1846,RDD,flux_fill,material_change,770,0,0.4171180931744312
+Full,small,1846,RDD,flux_fill,pattern_change,632,0,0.3423618634886241
+Full,small,1846,RDD,flux_fill,object_removal,703,0,0.3808234019501625
+Full,small,1846,RDD,none,blur_s1,1343,0,0.7275189599133262
+Full,small,1846,RDD,none,blur_s2,1336,0,0.723726977248104
+Full,small,1846,RDD,none,blur_s4,1261,0,0.6830985915492958
+Full,small,1846,RDD,none,noise_s2,588,0,0.31852654387865653
+Full,small,1846,RDD,none,noise_s5,372,0,0.20151679306608883
+Full,small,1846,RDD,none,noise_s10,304,0,0.1646803900325027
+Full,small,1846,RDD,none,jpeg_q95,873,0,0.47291440953412783
+Full,small,1846,RDD,none,jpeg_q75,737,0,0.3992416034669556
+Full,small,1846,RDD,none,jpeg_q50,609,0,0.32990249187432286
+Full,small,1846,RDD,none,noise_s50,898,0,0.48645720476706394
+Full,small,1846,RDD,none,noise_s255,1237,0,0.6700975081256771
+Full,small,1846,RIGID,sdxl,class_retaining,1145,0,0.6202600216684724
+Full,small,1846,RIGID,sdxl,class_changing,1248,1,0.676056338028169
+Full,small,1846,RIGID,sdxl,color_change,1144,0,0.6197183098591549
+Full,small,1846,RIGID,sdxl,material_change,1180,0,0.6392199349945829
+Full,small,1846,RIGID,sdxl,pattern_change,1141,0,0.6180931744312026
+Full,small,1846,RIGID,sdxl,object_removal,1250,0,0.6771397616468039
+Full,small,1846,RIGID,flux_fill,class_retaining,950,0,0.514626218851571
+Full,small,1846,RIGID,flux_fill,class_changing,997,0,0.5400866738894908
+Full,small,1846,RIGID,flux_fill,color_change,893,0,0.4837486457204767
+Full,small,1846,RIGID,flux_fill,material_change,914,0,0.49512459371614304
+Full,small,1846,RIGID,flux_fill,pattern_change,927,0,0.5021668472372698
+Full,small,1846,RIGID,flux_fill,object_removal,1008,0,0.5460455037919827
+Full,small,1846,RIGID,none,blur_s1,1238,0,0.6706392199349945
+Full,small,1846,RIGID,none,blur_s2,1314,0,0.7118093174431203
+Full,small,1846,RIGID,none,blur_s4,1458,0,0.789815817984832
+Full,small,1846,RIGID,none,noise_s2,851,4,0.4609967497291441
+Full,small,1846,RIGID,none,noise_s5,795,1,0.43066088840736727
+Full,small,1846,RIGID,none,noise_s10,780,0,0.4225352112676056
+Full,small,1846,RIGID,none,jpeg_q95,897,2,0.4859154929577465
+Full,small,1846,RIGID,none,jpeg_q75,859,2,0.46533044420368364
+Full,small,1846,RIGID,none,jpeg_q50,869,0,0.47074756229685805
+Full,small,1846,RIGID,none,noise_s50,1202,0,0.6511375947995667
+Full,small,1846,RIGID,none,noise_s255,1114,0,0.6034669555796316
+Full,small,1846,SDXL VAE,sdxl,class_retaining,1371,2,0.7426868905742146
+Full,small,1846,SDXL VAE,sdxl,class_changing,1366,2,0.7399783315276273
+Full,small,1846,SDXL VAE,sdxl,color_change,1376,3,0.7453954496208017
+Full,small,1846,SDXL VAE,sdxl,material_change,1377,3,0.7459371614301191
+Full,small,1846,SDXL VAE,sdxl,pattern_change,1392,3,0.7540628385698809
+Full,small,1846,SDXL VAE,sdxl,object_removal,1351,2,0.7318526543878656
+Full,small,1846,SDXL VAE,flux_fill,class_retaining,1259,2,0.6820151679306609
+Full,small,1846,SDXL VAE,flux_fill,class_changing,1222,3,0.6619718309859155
+Full,small,1846,SDXL VAE,flux_fill,color_change,1212,3,0.656554712892741
+Full,small,1846,SDXL VAE,flux_fill,material_change,1251,2,0.6776814734561214
+Full,small,1846,SDXL VAE,flux_fill,pattern_change,1187,1,0.643011917659805
+Full,small,1846,SDXL VAE,flux_fill,object_removal,1224,2,0.6630552546045504
+Full,small,1846,SDXL VAE,none,blur_s1,676,3,0.36619718309859156
+Full,small,1846,SDXL VAE,none,blur_s2,771,1,0.41765980498374866
+Full,small,1846,SDXL VAE,none,blur_s4,876,3,0.4745395449620802
+Full,small,1846,SDXL VAE,none,noise_s2,1060,3,0.5742145178764897
+Full,small,1846,SDXL VAE,none,noise_s5,1132,3,0.6132177681473456
+Full,small,1846,SDXL VAE,none,noise_s10,1170,2,0.6338028169014085
+Full,small,1846,SDXL VAE,none,jpeg_q95,1117,3,0.605092091007584
+Full,small,1846,SDXL VAE,none,jpeg_q75,1207,2,0.6538461538461539
+Full,small,1846,SDXL VAE,none,jpeg_q50,1212,2,0.656554712892741
+Full,small,1846,SDXL VAE,none,noise_s50,1270,2,0.6879739978331527
+Full,small,1846,SDXL VAE,none,noise_s255,1085,2,0.5877573131094258
+Full,small,1846,FLUX VAE,sdxl,class_retaining,1187,2,0.643011917659805
+Full,small,1846,FLUX VAE,sdxl,class_changing,1208,1,0.6543878656554712
+Full,small,1846,FLUX VAE,sdxl,color_change,1182,2,0.6403033586132177
+Full,small,1846,FLUX VAE,sdxl,material_change,1186,1,0.6424702058504875
+Full,small,1846,FLUX VAE,sdxl,pattern_change,1180,2,0.6392199349945829
+Full,small,1846,FLUX VAE,sdxl,object_removal,1168,0,0.6327193932827736
+Full,small,1846,FLUX VAE,flux_fill,class_retaining,1387,1,0.7513542795232936
+Full,small,1846,FLUX VAE,flux_fill,class_changing,1435,1,0.7773564463705309
+Full,small,1846,FLUX VAE,flux_fill,color_change,1359,2,0.7361863488624052
+Full,small,1846,FLUX VAE,flux_fill,material_change,1443,1,0.7816901408450704
+Full,small,1846,FLUX VAE,flux_fill,pattern_change,1381,1,0.7481040086673889
+Full,small,1846,FLUX VAE,flux_fill,object_removal,1381,1,0.7481040086673889
+Full,small,1846,FLUX VAE,none,blur_s1,962,1,0.5211267605633803
+Full,small,1846,FLUX VAE,none,blur_s2,1257,2,0.680931744312026
+Full,small,1846,FLUX VAE,none,blur_s4,1273,2,0.6895991332611051
+Full,small,1846,FLUX VAE,none,noise_s2,1028,1,0.5568797399783315
+Full,small,1846,FLUX VAE,none,noise_s5,995,1,0.5390032502708559
+Full,small,1846,FLUX VAE,none,noise_s10,932,3,0.504875406283857
+Full,small,1846,FLUX VAE,none,jpeg_q95,1123,1,0.6083423618634887
+Full,small,1846,FLUX VAE,none,jpeg_q75,1134,1,0.6143011917659805
+Full,small,1846,FLUX VAE,none,jpeg_q50,1012,1,0.5482123510292525
+Full,small,1846,FLUX VAE,none,noise_s50,817,1,0.44257854821235104
+Full,small,1846,FLUX VAE,none,noise_s255,738,1,0.39978331527627303
+Full,small,1846,Both raw,sdxl,class_retaining,1186,3,0.6424702058504875
+Full,small,1846,Both raw,sdxl,class_changing,1206,3,0.6533044420368364
+Full,small,1846,Both raw,sdxl,color_change,1180,4,0.6392199349945829
+Full,small,1846,Both raw,sdxl,material_change,1187,3,0.643011917659805
+Full,small,1846,Both raw,sdxl,pattern_change,1178,4,0.638136511375948
+Full,small,1846,Both raw,sdxl,object_removal,1167,2,0.6321776814734561
+Full,small,1846,Both raw,flux_fill,class_retaining,1385,3,0.7502708559046587
+Full,small,1846,Both raw,flux_fill,class_changing,1433,3,0.776273022751896
+Full,small,1846,Both raw,flux_fill,color_change,1358,4,0.7356446370530878
+Full,small,1846,Both raw,flux_fill,material_change,1441,3,0.7806067172264355
+Full,small,1846,Both raw,flux_fill,pattern_change,1379,2,0.747020585048754
+Full,small,1846,Both raw,flux_fill,object_removal,1379,3,0.747020585048754
+Full,small,1846,Both raw,none,blur_s1,961,3,0.5205850487540629
+Full,small,1846,Both raw,none,blur_s2,1256,3,0.6803900325027086
+Full,small,1846,Both raw,none,blur_s4,1270,4,0.6879739978331527
+Full,small,1846,Both raw,none,noise_s2,1027,3,0.5563380281690141
+Full,small,1846,Both raw,none,noise_s5,994,3,0.5384615384615384
+Full,small,1846,Both raw,none,noise_s10,931,5,0.5043336944745396
+Full,small,1846,Both raw,none,jpeg_q95,1121,3,0.6072589382448538
+Full,small,1846,Both raw,none,jpeg_q75,1133,3,0.613759479956663
+Full,small,1846,Both raw,none,jpeg_q50,1011,3,0.547670639219935
+Full,small,1846,Both raw,none,noise_s50,816,3,0.4420368364030336
+Full,small,1846,Both raw,none,noise_s255,738,3,0.39978331527627303
+Full,small,1846,Both standardized,sdxl,class_retaining,1312,3,0.7107258938244854
+Full,small,1846,Both standardized,sdxl,class_changing,1329,2,0.7199349945828819
+Full,small,1846,Both standardized,sdxl,color_change,1312,3,0.7107258938244854
+Full,small,1846,Both standardized,sdxl,material_change,1312,3,0.7107258938244854
+Full,small,1846,Both standardized,sdxl,pattern_change,1315,4,0.7123510292524377
+Full,small,1846,Both standardized,sdxl,object_removal,1298,2,0.7031419284940412
+Full,small,1846,Both standardized,flux_fill,class_retaining,1335,2,0.7231852654387866
+Full,small,1846,Both standardized,flux_fill,class_changing,1347,2,0.7296858071505958
+Full,small,1846,Both standardized,flux_fill,color_change,1276,4,0.6912242686890574
+Full,small,1846,Both standardized,flux_fill,material_change,1358,2,0.7356446370530878
+Full,small,1846,Both standardized,flux_fill,pattern_change,1312,1,0.7107258938244854
+Full,small,1846,Both standardized,flux_fill,object_removal,1320,2,0.7150595882990249
+Full,small,1846,Both standardized,none,blur_s1,759,3,0.4111592632719393
+Full,small,1846,Both standardized,none,blur_s2,962,1,0.5211267605633803
+Full,small,1846,Both standardized,none,blur_s4,1029,3,0.557421451787649
+Full,small,1846,Both standardized,none,noise_s2,1022,3,0.5536294691224268
+Full,small,1846,Both standardized,none,noise_s5,1026,3,0.5557963163596966
+Full,small,1846,Both standardized,none,noise_s10,1013,4,0.5487540628385699
+Full,small,1846,Both standardized,none,jpeg_q95,1118,3,0.6056338028169014
+Full,small,1846,Both standardized,none,jpeg_q75,1190,2,0.6446370530877573
+Full,small,1846,Both standardized,none,jpeg_q50,1137,2,0.6159263271939328
+Full,small,1846,Both standardized,none,noise_s50,1080,2,0.5850487540628385
+Full,small,1846,Both standardized,none,noise_s255,934,2,0.5059588299024919
+Full,medium,1078,AEROBLADE,sdxl,class_retaining,694,18,0.6437847866419295
+Full,medium,1078,AEROBLADE,sdxl,class_changing,726,13,0.673469387755102
+Full,medium,1078,AEROBLADE,sdxl,color_change,713,8,0.6614100185528757
+Full,medium,1078,AEROBLADE,sdxl,material_change,702,15,0.6512059369202227
+Full,medium,1078,AEROBLADE,sdxl,pattern_change,727,14,0.6743970315398887
+Full,medium,1078,AEROBLADE,sdxl,object_removal,512,15,0.4749536178107607
+Full,medium,1078,AEROBLADE,flux_fill,class_retaining,598,20,0.5547309833024119
+Full,medium,1078,AEROBLADE,flux_fill,class_changing,558,20,0.5176252319109462
+Full,medium,1078,AEROBLADE,flux_fill,color_change,696,28,0.6456400742115028
+Full,medium,1078,AEROBLADE,flux_fill,material_change,458,17,0.424860853432282
+Full,medium,1078,AEROBLADE,flux_fill,pattern_change,505,23,0.4684601113172542
+Full,medium,1078,AEROBLADE,flux_fill,object_removal,437,23,0.40538033395176254
+Full,medium,1078,AEROBLADE,none,blur_s1,1077,0,0.9990723562152134
+Full,medium,1078,AEROBLADE,none,blur_s2,1077,0,0.9990723562152134
+Full,medium,1078,AEROBLADE,none,blur_s4,1076,1,0.9981447124304267
+Full,medium,1078,AEROBLADE,none,noise_s2,0,7,0.0
+Full,medium,1078,AEROBLADE,none,noise_s5,0,0,0.0
+Full,medium,1078,AEROBLADE,none,noise_s10,0,0,0.0
+Full,medium,1078,AEROBLADE,none,jpeg_q95,35,53,0.032467532467532464
+Full,medium,1078,AEROBLADE,none,jpeg_q75,148,24,0.137291280148423
+Full,medium,1078,AEROBLADE,none,jpeg_q50,170,15,0.15769944341372913
+Full,medium,1078,AEROBLADE,none,noise_s50,0,0,0.0
+Full,medium,1078,AEROBLADE,none,noise_s255,0,0,0.0
+Full,medium,1078,RDD,sdxl,class_retaining,603,0,0.5593692022263451
+Full,medium,1078,RDD,sdxl,class_changing,652,0,0.6048237476808905
+Full,medium,1078,RDD,sdxl,color_change,592,0,0.549165120593692
+Full,medium,1078,RDD,sdxl,material_change,656,0,0.608534322820037
+Full,medium,1078,RDD,sdxl,pattern_change,569,0,0.5278293135435993
+Full,medium,1078,RDD,sdxl,object_removal,697,0,0.6465677179962894
+Full,medium,1078,RDD,flux_fill,class_retaining,324,0,0.300556586270872
+Full,medium,1078,RDD,flux_fill,class_changing,394,0,0.3654916512059369
+Full,medium,1078,RDD,flux_fill,color_change,330,0,0.30612244897959184
+Full,medium,1078,RDD,flux_fill,material_change,380,0,0.3525046382189239
+Full,medium,1078,RDD,flux_fill,pattern_change,288,0,0.26716141001855287
+Full,medium,1078,RDD,flux_fill,object_removal,348,0,0.3228200371057514
+Full,medium,1078,RDD,none,blur_s1,955,0,0.885899814471243
+Full,medium,1078,RDD,none,blur_s2,984,0,0.9128014842300557
+Full,medium,1078,RDD,none,blur_s4,949,0,0.8803339517625232
+Full,medium,1078,RDD,none,noise_s2,234,0,0.21706864564007422
+Full,medium,1078,RDD,none,noise_s5,103,0,0.09554730983302412
+Full,medium,1078,RDD,none,noise_s10,93,0,0.0862708719851577
+Full,medium,1078,RDD,none,jpeg_q95,446,0,0.4137291280148423
+Full,medium,1078,RDD,none,jpeg_q75,326,0,0.30241187384044527
+Full,medium,1078,RDD,none,jpeg_q50,211,0,0.19573283858998144
+Full,medium,1078,RDD,none,noise_s50,502,0,0.46567717996289426
+Full,medium,1078,RDD,none,noise_s255,927,0,0.859925788497217
+Full,medium,1078,RIGID,sdxl,class_retaining,756,0,0.7012987012987013
+Full,medium,1078,RIGID,sdxl,class_changing,807,0,0.74860853432282
+Full,medium,1078,RIGID,sdxl,color_change,739,0,0.6855287569573284
+Full,medium,1078,RIGID,sdxl,material_change,786,0,0.7291280148423006
+Full,medium,1078,RIGID,sdxl,pattern_change,740,0,0.686456400742115
+Full,medium,1078,RIGID,sdxl,object_removal,844,0,0.7829313543599258
+Full,medium,1078,RIGID,flux_fill,class_retaining,582,0,0.5398886827458256
+Full,medium,1078,RIGID,flux_fill,class_changing,634,0,0.588126159554731
+Full,medium,1078,RIGID,flux_fill,color_change,586,0,0.5435992578849722
+Full,medium,1078,RIGID,flux_fill,material_change,584,0,0.5417439703153989
+Full,medium,1078,RIGID,flux_fill,pattern_change,552,0,0.5120593692022264
+Full,medium,1078,RIGID,flux_fill,object_removal,664,0,0.6159554730983302
+Full,medium,1078,RIGID,none,blur_s1,798,0,0.7402597402597403
+Full,medium,1078,RIGID,none,blur_s2,872,0,0.8089053803339518
+Full,medium,1078,RIGID,none,blur_s4,962,0,0.8923933209647495
+Full,medium,1078,RIGID,none,noise_s2,490,0,0.45454545454545453
+Full,medium,1078,RIGID,none,noise_s5,342,1,0.3172541743970315
+Full,medium,1078,RIGID,none,noise_s10,329,0,0.3051948051948052
+Full,medium,1078,RIGID,none,jpeg_q95,451,0,0.41836734693877553
+Full,medium,1078,RIGID,none,jpeg_q75,432,0,0.4007421150278293
+Full,medium,1078,RIGID,none,jpeg_q50,448,0,0.4155844155844156
+Full,medium,1078,RIGID,none,noise_s50,683,0,0.6335807050092764
+Full,medium,1078,RIGID,none,noise_s255,732,0,0.6790352504638218
+Full,medium,1078,SDXL VAE,sdxl,class_retaining,1003,2,0.9304267161410018
+Full,medium,1078,SDXL VAE,sdxl,class_changing,1011,2,0.937847866419295
+Full,medium,1078,SDXL VAE,sdxl,color_change,990,2,0.9183673469387755
+Full,medium,1078,SDXL VAE,sdxl,material_change,998,2,0.9257884972170687
+Full,medium,1078,SDXL VAE,sdxl,pattern_change,1004,2,0.9313543599257885
+Full,medium,1078,SDXL VAE,sdxl,object_removal,964,3,0.8942486085343229
+Full,medium,1078,SDXL VAE,flux_fill,class_retaining,837,3,0.7764378478664193
+Full,medium,1078,SDXL VAE,flux_fill,class_changing,826,3,0.7662337662337663
+Full,medium,1078,SDXL VAE,flux_fill,color_change,844,3,0.7829313543599258
+Full,medium,1078,SDXL VAE,flux_fill,material_change,829,2,0.7690166975881262
+Full,medium,1078,SDXL VAE,flux_fill,pattern_change,809,4,0.7504638218923934
+Full,medium,1078,SDXL VAE,flux_fill,object_removal,804,2,0.7458256029684601
+Full,medium,1078,SDXL VAE,none,blur_s1,315,3,0.2922077922077922
+Full,medium,1078,SDXL VAE,none,blur_s2,404,3,0.3747680890538033
+Full,medium,1078,SDXL VAE,none,blur_s4,507,3,0.47031539888682744
+Full,medium,1078,SDXL VAE,none,noise_s2,633,3,0.5871985157699443
+Full,medium,1078,SDXL VAE,none,noise_s5,688,4,0.6382189239332097
+Full,medium,1078,SDXL VAE,none,noise_s10,717,4,0.6651205936920223
+Full,medium,1078,SDXL VAE,none,jpeg_q95,750,4,0.6957328385899815
+Full,medium,1078,SDXL VAE,none,jpeg_q75,806,3,0.7476808905380334
+Full,medium,1078,SDXL VAE,none,jpeg_q50,744,3,0.6901669758812616
+Full,medium,1078,SDXL VAE,none,noise_s50,671,3,0.6224489795918368
+Full,medium,1078,SDXL VAE,none,noise_s255,388,2,0.35992578849721707
+Full,medium,1078,FLUX VAE,sdxl,class_retaining,740,3,0.686456400742115
+Full,medium,1078,FLUX VAE,sdxl,class_changing,726,3,0.673469387755102
+Full,medium,1078,FLUX VAE,sdxl,color_change,726,3,0.673469387755102
+Full,medium,1078,FLUX VAE,sdxl,material_change,724,4,0.6716141001855288
+Full,medium,1078,FLUX VAE,sdxl,pattern_change,715,3,0.6632653061224489
+Full,medium,1078,FLUX VAE,sdxl,object_removal,704,4,0.6530612244897959
+Full,medium,1078,FLUX VAE,flux_fill,class_retaining,1000,4,0.9276437847866419
+Full,medium,1078,FLUX VAE,flux_fill,class_changing,1008,3,0.935064935064935
+Full,medium,1078,FLUX VAE,flux_fill,color_change,1010,3,0.9369202226345084
+Full,medium,1078,FLUX VAE,flux_fill,material_change,1003,3,0.9304267161410018
+Full,medium,1078,FLUX VAE,flux_fill,pattern_change,1003,3,0.9304267161410018
+Full,medium,1078,FLUX VAE,flux_fill,object_removal,1005,3,0.9322820037105751
+Full,medium,1078,FLUX VAE,none,blur_s1,566,4,0.5250463821892394
+Full,medium,1078,FLUX VAE,none,blur_s2,796,3,0.738404452690167
+Full,medium,1078,FLUX VAE,none,blur_s4,808,3,0.7495361781076066
+Full,medium,1078,FLUX VAE,none,noise_s2,590,3,0.5473098330241187
+Full,medium,1078,FLUX VAE,none,noise_s5,497,3,0.461038961038961
+Full,medium,1078,FLUX VAE,none,noise_s10,463,3,0.4294990723562152
+Full,medium,1078,FLUX VAE,none,jpeg_q95,765,3,0.7096474953617811
+Full,medium,1078,FLUX VAE,none,jpeg_q75,726,4,0.673469387755102
+Full,medium,1078,FLUX VAE,none,jpeg_q50,615,3,0.5705009276437848
+Full,medium,1078,FLUX VAE,none,noise_s50,373,3,0.3460111317254174
+Full,medium,1078,FLUX VAE,none,noise_s255,249,3,0.23098330241187384
+Full,medium,1078,Both raw,sdxl,class_retaining,742,5,0.6883116883116883
+Full,medium,1078,Both raw,sdxl,class_changing,734,5,0.6808905380333952
+Full,medium,1078,Both raw,sdxl,color_change,731,5,0.6781076066790352
+Full,medium,1078,Both raw,sdxl,material_change,727,6,0.6743970315398887
+Full,medium,1078,Both raw,sdxl,pattern_change,720,5,0.6679035250463822
+Full,medium,1078,Both raw,sdxl,object_removal,709,6,0.6576994434137291
+Full,medium,1078,Both raw,flux_fill,class_retaining,998,5,0.9257884972170687
+Full,medium,1078,Both raw,flux_fill,class_changing,1006,5,0.9332096474953617
+Full,medium,1078,Both raw,flux_fill,color_change,1008,5,0.935064935064935
+Full,medium,1078,Both raw,flux_fill,material_change,1001,5,0.9285714285714286
+Full,medium,1078,Both raw,flux_fill,pattern_change,1001,5,0.9285714285714286
+Full,medium,1078,Both raw,flux_fill,object_removal,1002,5,0.9294990723562152
+Full,medium,1078,Both raw,none,blur_s1,563,6,0.5222634508348795
+Full,medium,1078,Both raw,none,blur_s2,794,5,0.7365491651205937
+Full,medium,1078,Both raw,none,blur_s4,806,5,0.7476808905380334
+Full,medium,1078,Both raw,none,noise_s2,588,5,0.5454545454545454
+Full,medium,1078,Both raw,none,noise_s5,496,5,0.4601113172541744
+Full,medium,1078,Both raw,none,noise_s10,461,5,0.42764378478664195
+Full,medium,1078,Both raw,none,jpeg_q95,762,5,0.7068645640074211
+Full,medium,1078,Both raw,none,jpeg_q75,724,6,0.6716141001855288
+Full,medium,1078,Both raw,none,jpeg_q50,613,5,0.5686456400742115
+Full,medium,1078,Both raw,none,noise_s50,371,5,0.34415584415584416
+Full,medium,1078,Both raw,none,noise_s255,247,4,0.22912801484230055
+Full,medium,1078,Both standardized,sdxl,class_retaining,970,3,0.8998144712430427
+Full,medium,1078,Both standardized,sdxl,class_changing,984,3,0.9128014842300557
+Full,medium,1078,Both standardized,sdxl,color_change,957,3,0.8877551020408163
+Full,medium,1078,Both standardized,sdxl,material_change,972,3,0.9016697588126159
+Full,medium,1078,Both standardized,sdxl,pattern_change,970,3,0.8998144712430427
+Full,medium,1078,Both standardized,sdxl,object_removal,941,5,0.87291280148423
+Full,medium,1078,Both standardized,flux_fill,class_retaining,953,4,0.8840445269016698
+Full,medium,1078,Both standardized,flux_fill,class_changing,973,4,0.9025974025974026
+Full,medium,1078,Both standardized,flux_fill,color_change,956,4,0.8868274582560297
+Full,medium,1078,Both standardized,flux_fill,material_change,959,3,0.8896103896103896
+Full,medium,1078,Both standardized,flux_fill,pattern_change,941,5,0.87291280148423
+Full,medium,1078,Both standardized,flux_fill,object_removal,950,3,0.8812615955473099
+Full,medium,1078,Both standardized,none,blur_s1,405,5,0.37569573283859
+Full,medium,1078,Both standardized,none,blur_s2,576,4,0.5343228200371057
+Full,medium,1078,Both standardized,none,blur_s4,622,4,0.5769944341372912
+Full,medium,1078,Both standardized,none,noise_s2,582,4,0.5398886827458256
+Full,medium,1078,Both standardized,none,noise_s5,573,5,0.5315398886827458
+Full,medium,1078,Both standardized,none,noise_s10,601,5,0.5575139146567718
+Full,medium,1078,Both standardized,none,jpeg_q95,766,5,0.7105751391465677
+Full,medium,1078,Both standardized,none,jpeg_q75,783,4,0.7263450834879406
+Full,medium,1078,Both standardized,none,jpeg_q50,673,4,0.62430426716141
+Full,medium,1078,Both standardized,none,noise_s50,557,4,0.5166975881261595
+Full,medium,1078,Both standardized,none,noise_s255,287,3,0.2662337662337662
+Full,large,646,AEROBLADE,sdxl,class_retaining,528,1,0.8173374613003096
+Full,large,646,AEROBLADE,sdxl,class_changing,540,3,0.8359133126934984
+Full,large,646,AEROBLADE,sdxl,color_change,517,4,0.8003095975232198
+Full,large,646,AEROBLADE,sdxl,material_change,531,4,0.8219814241486069
+Full,large,646,AEROBLADE,sdxl,pattern_change,557,0,0.8622291021671826
+Full,large,646,AEROBLADE,sdxl,object_removal,402,4,0.6222910216718266
+Full,large,646,AEROBLADE,flux_fill,class_retaining,360,8,0.5572755417956656
+Full,large,646,AEROBLADE,flux_fill,class_changing,328,4,0.5077399380804953
+Full,large,646,AEROBLADE,flux_fill,color_change,388,5,0.6006191950464397
+Full,large,646,AEROBLADE,flux_fill,material_change,268,1,0.4148606811145511
+Full,large,646,AEROBLADE,flux_fill,pattern_change,318,5,0.49226006191950467
+Full,large,646,AEROBLADE,flux_fill,object_removal,263,6,0.4071207430340557
+Full,large,646,AEROBLADE,none,blur_s1,646,0,1.0
+Full,large,646,AEROBLADE,none,blur_s2,646,0,1.0
+Full,large,646,AEROBLADE,none,blur_s4,646,0,1.0
+Full,large,646,AEROBLADE,none,noise_s2,1,0,0.0015479876160990713
+Full,large,646,AEROBLADE,none,noise_s5,0,0,0.0
+Full,large,646,AEROBLADE,none,noise_s10,0,0,0.0
+Full,large,646,AEROBLADE,none,jpeg_q95,32,25,0.04953560371517028
+Full,large,646,AEROBLADE,none,jpeg_q75,105,8,0.16253869969040247
+Full,large,646,AEROBLADE,none,jpeg_q50,125,5,0.19349845201238391
+Full,large,646,AEROBLADE,none,noise_s50,0,0,0.0
+Full,large,646,AEROBLADE,none,noise_s255,0,0,0.0
+Full,large,646,RDD,sdxl,class_retaining,347,0,0.5371517027863777
+Full,large,646,RDD,sdxl,class_changing,368,0,0.5696594427244582
+Full,large,646,RDD,sdxl,color_change,320,0,0.4953560371517028
+Full,large,646,RDD,sdxl,material_change,350,0,0.541795665634675
+Full,large,646,RDD,sdxl,pattern_change,308,0,0.47678018575851394
+Full,large,646,RDD,sdxl,object_removal,406,0,0.628482972136223
+Full,large,646,RDD,flux_fill,class_retaining,171,0,0.2647058823529412
+Full,large,646,RDD,flux_fill,class_changing,207,0,0.3204334365325077
+Full,large,646,RDD,flux_fill,color_change,186,0,0.28792569659442724
+Full,large,646,RDD,flux_fill,material_change,214,0,0.33126934984520123
+Full,large,646,RDD,flux_fill,pattern_change,152,0,0.23529411764705882
+Full,large,646,RDD,flux_fill,object_removal,209,0,0.3235294117647059
+Full,large,646,RDD,none,blur_s1,623,0,0.9643962848297214
+Full,large,646,RDD,none,blur_s2,638,0,0.9876160990712074
+Full,large,646,RDD,none,blur_s4,626,0,0.9690402476780186
+Full,large,646,RDD,none,noise_s2,129,0,0.1996904024767802
+Full,large,646,RDD,none,noise_s5,53,0,0.08204334365325078
+Full,large,646,RDD,none,noise_s10,41,0,0.06346749226006192
+Full,large,646,RDD,none,jpeg_q95,304,0,0.47058823529411764
+Full,large,646,RDD,none,jpeg_q75,192,0,0.29721362229102166
+Full,large,646,RDD,none,jpeg_q50,80,0,0.1238390092879257
+Full,large,646,RDD,none,noise_s50,315,0,0.48761609907120745
+Full,large,646,RDD,none,noise_s255,619,0,0.958204334365325
+Full,large,646,RIGID,sdxl,class_retaining,498,0,0.7708978328173375
+Full,large,646,RIGID,sdxl,class_changing,537,1,0.8312693498452013
+Full,large,646,RIGID,sdxl,color_change,504,0,0.7801857585139319
+Full,large,646,RIGID,sdxl,material_change,512,0,0.7925696594427245
+Full,large,646,RIGID,sdxl,pattern_change,486,0,0.7523219814241486
+Full,large,646,RIGID,sdxl,object_removal,551,0,0.8529411764705882
+Full,large,646,RIGID,flux_fill,class_retaining,394,0,0.6099071207430341
+Full,large,646,RIGID,flux_fill,class_changing,443,0,0.6857585139318886
+Full,large,646,RIGID,flux_fill,color_change,415,0,0.6424148606811145
+Full,large,646,RIGID,flux_fill,material_change,387,0,0.5990712074303406
+Full,large,646,RIGID,flux_fill,pattern_change,362,0,0.5603715170278638
+Full,large,646,RIGID,flux_fill,object_removal,443,0,0.6857585139318886
+Full,large,646,RIGID,none,blur_s1,505,0,0.781733746130031
+Full,large,646,RIGID,none,blur_s2,564,0,0.8730650154798761
+Full,large,646,RIGID,none,blur_s4,602,0,0.9318885448916409
+Full,large,646,RIGID,none,noise_s2,226,1,0.3498452012383901
+Full,large,646,RIGID,none,noise_s5,156,0,0.24148606811145512
+Full,large,646,RIGID,none,noise_s10,148,0,0.22910216718266255
+Full,large,646,RIGID,none,jpeg_q95,232,0,0.3591331269349845
+Full,large,646,RIGID,none,jpeg_q75,202,0,0.3126934984520124
+Full,large,646,RIGID,none,jpeg_q50,261,0,0.4040247678018576
+Full,large,646,RIGID,none,noise_s50,390,0,0.6037151702786377
+Full,large,646,RIGID,none,noise_s255,494,0,0.7647058823529411
+Full,large,646,SDXL VAE,sdxl,class_retaining,637,1,0.9860681114551083
+Full,large,646,SDXL VAE,sdxl,class_changing,636,1,0.9845201238390093
+Full,large,646,SDXL VAE,sdxl,color_change,636,1,0.9845201238390093
+Full,large,646,SDXL VAE,sdxl,material_change,638,1,0.9876160990712074
+Full,large,646,SDXL VAE,sdxl,pattern_change,636,1,0.9845201238390093
+Full,large,646,SDXL VAE,sdxl,object_removal,632,1,0.978328173374613
+Full,large,646,SDXL VAE,flux_fill,class_retaining,544,2,0.8421052631578947
+Full,large,646,SDXL VAE,flux_fill,class_changing,538,2,0.8328173374613003
+Full,large,646,SDXL VAE,flux_fill,color_change,550,2,0.8513931888544891
+Full,large,646,SDXL VAE,flux_fill,material_change,538,2,0.8328173374613003
+Full,large,646,SDXL VAE,flux_fill,pattern_change,520,2,0.804953560371517
+Full,large,646,SDXL VAE,flux_fill,object_removal,520,1,0.804953560371517
+Full,large,646,SDXL VAE,none,blur_s1,152,1,0.23529411764705882
+Full,large,646,SDXL VAE,none,blur_s2,236,1,0.3653250773993808
+Full,large,646,SDXL VAE,none,blur_s4,373,1,0.5773993808049536
+Full,large,646,SDXL VAE,none,noise_s2,438,2,0.6780185758513931
+Full,large,646,SDXL VAE,none,noise_s5,423,3,0.6547987616099071
+Full,large,646,SDXL VAE,none,noise_s10,423,1,0.6547987616099071
+Full,large,646,SDXL VAE,none,jpeg_q95,524,2,0.8111455108359134
+Full,large,646,SDXL VAE,none,jpeg_q75,537,1,0.8312693498452013
+Full,large,646,SDXL VAE,none,jpeg_q50,456,2,0.7058823529411765
+Full,large,646,SDXL VAE,none,noise_s50,360,1,0.5572755417956656
+Full,large,646,SDXL VAE,none,noise_s255,79,0,0.12229102167182662
+Full,large,646,FLUX VAE,sdxl,class_retaining,452,1,0.6996904024767802
+Full,large,646,FLUX VAE,sdxl,class_changing,442,2,0.6842105263157895
+Full,large,646,FLUX VAE,sdxl,color_change,443,2,0.6857585139318886
+Full,large,646,FLUX VAE,sdxl,material_change,441,2,0.6826625386996904
+Full,large,646,FLUX VAE,sdxl,pattern_change,447,3,0.6919504643962848
+Full,large,646,FLUX VAE,sdxl,object_removal,434,2,0.6718266253869969
+Full,large,646,FLUX VAE,flux_fill,class_retaining,630,1,0.9752321981424149
+Full,large,646,FLUX VAE,flux_fill,class_changing,630,2,0.9752321981424149
+Full,large,646,FLUX VAE,flux_fill,color_change,632,2,0.978328173374613
+Full,large,646,FLUX VAE,flux_fill,material_change,632,2,0.978328173374613
+Full,large,646,FLUX VAE,flux_fill,pattern_change,633,2,0.9798761609907121
+Full,large,646,FLUX VAE,flux_fill,object_removal,626,2,0.9690402476780186
+Full,large,646,FLUX VAE,none,blur_s1,358,2,0.5541795665634675
+Full,large,646,FLUX VAE,none,blur_s2,499,1,0.7724458204334366
+Full,large,646,FLUX VAE,none,blur_s4,493,1,0.7631578947368421
+Full,large,646,FLUX VAE,none,noise_s2,321,2,0.4969040247678019
+Full,large,646,FLUX VAE,none,noise_s5,233,2,0.3606811145510836
+Full,large,646,FLUX VAE,none,noise_s10,212,2,0.3281733746130031
+Full,large,646,FLUX VAE,none,jpeg_q95,493,2,0.7631578947368421
+Full,large,646,FLUX VAE,none,jpeg_q75,476,2,0.7368421052631579
+Full,large,646,FLUX VAE,none,jpeg_q50,381,2,0.5897832817337462
+Full,large,646,FLUX VAE,none,noise_s50,149,2,0.2306501547987616
+Full,large,646,FLUX VAE,none,noise_s255,56,2,0.08668730650154799
+Full,large,646,Both raw,sdxl,class_retaining,474,2,0.7337461300309598
+Full,large,646,Both raw,sdxl,class_changing,472,3,0.7306501547987616
+Full,large,646,Both raw,sdxl,color_change,464,3,0.718266253869969
+Full,large,646,Both raw,sdxl,material_change,468,3,0.7244582043343654
+Full,large,646,Both raw,sdxl,pattern_change,479,4,0.7414860681114551
+Full,large,646,Both raw,sdxl,object_removal,461,3,0.7136222910216719
+Full,large,646,Both raw,flux_fill,class_retaining,629,2,0.9736842105263158
+Full,large,646,Both raw,flux_fill,class_changing,629,3,0.9736842105263158
+Full,large,646,Both raw,flux_fill,color_change,631,3,0.9767801857585139
+Full,large,646,Both raw,flux_fill,material_change,631,3,0.9767801857585139
+Full,large,646,Both raw,flux_fill,pattern_change,632,3,0.978328173374613
+Full,large,646,Both raw,flux_fill,object_removal,625,3,0.9674922600619195
+Full,large,646,Both raw,none,blur_s1,358,3,0.5541795665634675
+Full,large,646,Both raw,none,blur_s2,498,2,0.7708978328173375
+Full,large,646,Both raw,none,blur_s4,492,2,0.7616099071207431
+Full,large,646,Both raw,none,noise_s2,321,3,0.4969040247678019
+Full,large,646,Both raw,none,noise_s5,233,3,0.3606811145510836
+Full,large,646,Both raw,none,noise_s10,212,3,0.3281733746130031
+Full,large,646,Both raw,none,jpeg_q95,492,3,0.7616099071207431
+Full,large,646,Both raw,none,jpeg_q75,475,3,0.7352941176470589
+Full,large,646,Both raw,none,jpeg_q50,380,3,0.5882352941176471
+Full,large,646,Both raw,none,noise_s50,149,3,0.2306501547987616
+Full,large,646,Both raw,none,noise_s255,56,2,0.08668730650154799
+Full,large,646,Both standardized,sdxl,class_retaining,631,1,0.9767801857585139
+Full,large,646,Both standardized,sdxl,class_changing,631,2,0.9767801857585139
+Full,large,646,Both standardized,sdxl,color_change,633,2,0.9798761609907121
+Full,large,646,Both standardized,sdxl,material_change,633,2,0.9798761609907121
+Full,large,646,Both standardized,sdxl,pattern_change,631,2,0.9767801857585139
+Full,large,646,Both standardized,sdxl,object_removal,624,2,0.9659442724458205
+Full,large,646,Both standardized,flux_fill,class_retaining,606,1,0.9380804953560371
+Full,large,646,Both standardized,flux_fill,class_changing,617,2,0.955108359133127
+Full,large,646,Both standardized,flux_fill,color_change,619,3,0.958204334365325
+Full,large,646,Both standardized,flux_fill,material_change,615,3,0.9520123839009288
+Full,large,646,Both standardized,flux_fill,pattern_change,613,3,0.9489164086687306
+Full,large,646,Both standardized,flux_fill,object_removal,607,3,0.9396284829721362
+Full,large,646,Both standardized,none,blur_s1,228,3,0.35294117647058826
+Full,large,646,Both standardized,none,blur_s2,360,1,0.5572755417956656
+Full,large,646,Both standardized,none,blur_s4,411,1,0.6362229102167183
+Full,large,646,Both standardized,none,noise_s2,378,4,0.5851393188854489
+Full,large,646,Both standardized,none,noise_s5,330,5,0.5108359133126935
+Full,large,646,Both standardized,none,noise_s10,326,3,0.5046439628482973
+Full,large,646,Both standardized,none,jpeg_q95,522,4,0.8080495356037152
+Full,large,646,Both standardized,none,jpeg_q75,517,3,0.8003095975232198
+Full,large,646,Both standardized,none,jpeg_q50,411,4,0.6362229102167183
+Full,large,646,Both standardized,none,noise_s50,286,2,0.44272445820433437
+Full,large,646,Both standardized,none,noise_s255,40,1,0.06191950464396285
+Evaluation,all,3510,AEROBLADE,sdxl,class_retaining,1934,113,0.550997150997151
+Evaluation,all,3510,AEROBLADE,sdxl,class_changing,1987,108,0.566096866096866
+Evaluation,all,3510,AEROBLADE,sdxl,color_change,1941,122,0.552991452991453
+Evaluation,all,3510,AEROBLADE,sdxl,material_change,1952,109,0.5561253561253561
+Evaluation,all,3510,AEROBLADE,sdxl,pattern_change,1997,106,0.568945868945869
+Evaluation,all,3510,AEROBLADE,sdxl,object_removal,1428,101,0.40683760683760684
+Evaluation,all,3510,AEROBLADE,flux_fill,class_retaining,1852,154,0.5276353276353276
+Evaluation,all,3510,AEROBLADE,flux_fill,class_changing,1713,164,0.488034188034188
+Evaluation,all,3510,AEROBLADE,flux_fill,color_change,2195,135,0.6253561253561254
+Evaluation,all,3510,AEROBLADE,flux_fill,material_change,1454,109,0.41424501424501425
+Evaluation,all,3510,AEROBLADE,flux_fill,pattern_change,1434,126,0.40854700854700854
+Evaluation,all,3510,AEROBLADE,flux_fill,object_removal,1430,139,0.4074074074074074
+Evaluation,all,3510,AEROBLADE,none,blur_s1,3502,2,0.9977207977207977
+Evaluation,all,3510,AEROBLADE,none,blur_s2,3498,1,0.9965811965811966
+Evaluation,all,3510,AEROBLADE,none,blur_s4,3487,5,0.9934472934472934
+Evaluation,all,3510,AEROBLADE,none,noise_s2,13,286,0.003703703703703704
+Evaluation,all,3510,AEROBLADE,none,noise_s5,0,20,0.0
+Evaluation,all,3510,AEROBLADE,none,noise_s10,0,1,0.0
+Evaluation,all,3510,AEROBLADE,none,jpeg_q95,104,637,0.02962962962962963
+Evaluation,all,3510,AEROBLADE,none,jpeg_q75,381,214,0.10854700854700855
+Evaluation,all,3510,AEROBLADE,none,jpeg_q50,433,122,0.12336182336182336
+Evaluation,all,3510,AEROBLADE,none,noise_s50,0,0,0.0
+Evaluation,all,3510,AEROBLADE,none,noise_s255,0,0,0.0
+Evaluation,all,3510,RDD,sdxl,class_retaining,1888,0,0.5378917378917379
+Evaluation,all,3510,RDD,sdxl,class_changing,2032,0,0.5789173789173789
+Evaluation,all,3510,RDD,sdxl,color_change,1831,0,0.5216524216524216
+Evaluation,all,3510,RDD,sdxl,material_change,1999,0,0.5695156695156696
+Evaluation,all,3510,RDD,sdxl,pattern_change,1803,0,0.5136752136752136
+Evaluation,all,3510,RDD,sdxl,object_removal,2136,0,0.6085470085470085
+Evaluation,all,3510,RDD,flux_fill,class_retaining,1160,0,0.33048433048433046
+Evaluation,all,3510,RDD,flux_fill,class_changing,1308,0,0.37264957264957266
+Evaluation,all,3510,RDD,flux_fill,color_change,1144,0,0.32592592592592595
+Evaluation,all,3510,RDD,flux_fill,material_change,1344,0,0.38290598290598293
+Evaluation,all,3510,RDD,flux_fill,pattern_change,1053,0,0.3
+Evaluation,all,3510,RDD,flux_fill,object_removal,1237,0,0.3524216524216524
+Evaluation,all,3510,RDD,none,blur_s1,2867,0,0.8168091168091168
+Evaluation,all,3510,RDD,none,blur_s2,2903,0,0.827065527065527
+Evaluation,all,3510,RDD,none,blur_s4,2788,0,0.7943019943019943
+Evaluation,all,3510,RDD,none,noise_s2,927,0,0.2641025641025641
+Evaluation,all,3510,RDD,none,noise_s5,517,0,0.1472934472934473
+Evaluation,all,3510,RDD,none,noise_s10,430,0,0.1225071225071225
+Evaluation,all,3510,RDD,none,jpeg_q95,1594,0,0.45413105413105415
+Evaluation,all,3510,RDD,none,jpeg_q75,1233,0,0.35128205128205126
+Evaluation,all,3510,RDD,none,jpeg_q50,886,0,0.25242165242165243
+Evaluation,all,3510,RDD,none,noise_s50,1682,0,0.4792022792022792
+Evaluation,all,3510,RDD,none,noise_s255,2737,0,0.7797720797720797
+Evaluation,all,3510,RIGID,sdxl,class_retaining,2356,0,0.6712250712250712
+Evaluation,all,3510,RIGID,sdxl,class_changing,2546,2,0.7253561253561254
+Evaluation,all,3510,RIGID,sdxl,color_change,2344,0,0.6678062678062678
+Evaluation,all,3510,RIGID,sdxl,material_change,2432,0,0.6928774928774929
+Evaluation,all,3510,RIGID,sdxl,pattern_change,2326,0,0.6626780626780627
+Evaluation,all,3510,RIGID,sdxl,object_removal,2596,0,0.7396011396011396
+Evaluation,all,3510,RIGID,flux_fill,class_retaining,1891,0,0.5387464387464388
+Evaluation,all,3510,RIGID,flux_fill,class_changing,2036,0,0.58005698005698
+Evaluation,all,3510,RIGID,flux_fill,color_change,1865,0,0.5313390313390314
+Evaluation,all,3510,RIGID,flux_fill,material_change,1853,0,0.527920227920228
+Evaluation,all,3510,RIGID,flux_fill,pattern_change,1807,0,0.5148148148148148
+Evaluation,all,3510,RIGID,flux_fill,object_removal,2080,0,0.5925925925925926
+Evaluation,all,3510,RIGID,none,blur_s1,2498,0,0.7116809116809116
+Evaluation,all,3510,RIGID,none,blur_s2,2702,0,0.7698005698005698
+Evaluation,all,3510,RIGID,none,blur_s4,2971,0,0.8464387464387464
+Evaluation,all,3510,RIGID,none,noise_s2,1536,5,0.4376068376068376
+Evaluation,all,3510,RIGID,none,noise_s5,1269,2,0.36153846153846153
+Evaluation,all,3510,RIGID,none,noise_s10,1228,0,0.34985754985754985
+Evaluation,all,3510,RIGID,none,jpeg_q95,1553,2,0.44245014245014247
+Evaluation,all,3510,RIGID,none,jpeg_q75,1467,2,0.41794871794871796
+Evaluation,all,3510,RIGID,none,jpeg_q50,1554,0,0.4427350427350427
+Evaluation,all,3510,RIGID,none,noise_s50,2229,0,0.635042735042735
+Evaluation,all,3510,RIGID,none,noise_s255,2296,0,0.6541310541310541
+Evaluation,all,3510,SDXL VAE,sdxl,class_retaining,2954,5,0.8415954415954416
+Evaluation,all,3510,SDXL VAE,sdxl,class_changing,2958,5,0.8427350427350427
+Evaluation,all,3510,SDXL VAE,sdxl,color_change,2945,6,0.8390313390313391
+Evaluation,all,3510,SDXL VAE,sdxl,material_change,2957,6,0.8424501424501425
+Evaluation,all,3510,SDXL VAE,sdxl,pattern_change,2975,6,0.8475783475783476
+Evaluation,all,3510,SDXL VAE,sdxl,object_removal,2890,6,0.8233618233618234
+Evaluation,all,3510,SDXL VAE,flux_fill,class_retaining,2591,7,0.7381766381766381
+Evaluation,all,3510,SDXL VAE,flux_fill,class_changing,2540,8,0.7236467236467237
+Evaluation,all,3510,SDXL VAE,flux_fill,color_change,2558,8,0.7287749287749288
+Evaluation,all,3510,SDXL VAE,flux_fill,material_change,2577,6,0.7341880341880341
+Evaluation,all,3510,SDXL VAE,flux_fill,pattern_change,2471,7,0.703988603988604
+Evaluation,all,3510,SDXL VAE,flux_fill,object_removal,2509,5,0.7148148148148148
+Evaluation,all,3510,SDXL VAE,none,blur_s1,1127,7,0.3210826210826211
+Evaluation,all,3510,SDXL VAE,none,blur_s2,1394,5,0.39715099715099716
+Evaluation,all,3510,SDXL VAE,none,blur_s4,1730,7,0.4928774928774929
+Evaluation,all,3510,SDXL VAE,none,noise_s2,2095,8,0.5968660968660968
+Evaluation,all,3510,SDXL VAE,none,noise_s5,2208,10,0.629059829059829
+Evaluation,all,3510,SDXL VAE,none,noise_s10,2275,7,0.6481481481481481
+Evaluation,all,3510,SDXL VAE,none,jpeg_q95,2345,9,0.6680911680911681
+Evaluation,all,3510,SDXL VAE,none,jpeg_q75,2500,6,0.7122507122507122
+Evaluation,all,3510,SDXL VAE,none,jpeg_q50,2369,7,0.6749287749287749
+Evaluation,all,3510,SDXL VAE,none,noise_s50,2268,6,0.6461538461538462
+Evaluation,all,3510,SDXL VAE,none,noise_s255,1537,4,0.4378917378917379
+Evaluation,all,3510,FLUX VAE,sdxl,class_retaining,2344,6,0.6678062678062678
+Evaluation,all,3510,FLUX VAE,sdxl,class_changing,2340,6,0.6666666666666666
+Evaluation,all,3510,FLUX VAE,sdxl,color_change,2313,7,0.658974358974359
+Evaluation,all,3510,FLUX VAE,sdxl,material_change,2315,7,0.6595441595441596
+Evaluation,all,3510,FLUX VAE,sdxl,pattern_change,2301,8,0.6555555555555556
+Evaluation,all,3510,FLUX VAE,sdxl,object_removal,2272,6,0.6472934472934473
+Evaluation,all,3510,FLUX VAE,flux_fill,class_retaining,2961,6,0.8435897435897436
+Evaluation,all,3510,FLUX VAE,flux_fill,class_changing,3017,6,0.8595441595441595
+Evaluation,all,3510,FLUX VAE,flux_fill,color_change,2947,7,0.8396011396011396
+Evaluation,all,3510,FLUX VAE,flux_fill,material_change,3022,6,0.860968660968661
+Evaluation,all,3510,FLUX VAE,flux_fill,pattern_change,2964,6,0.8444444444444444
+Evaluation,all,3510,FLUX VAE,flux_fill,object_removal,2959,6,0.843019943019943
+Evaluation,all,3510,FLUX VAE,none,blur_s1,1850,7,0.5270655270655271
+Evaluation,all,3510,FLUX VAE,none,blur_s2,2512,6,0.7156695156695156
+Evaluation,all,3510,FLUX VAE,none,blur_s4,2533,6,0.7216524216524216
+Evaluation,all,3510,FLUX VAE,none,noise_s2,1912,6,0.5447293447293448
+Evaluation,all,3510,FLUX VAE,none,noise_s5,1701,6,0.4846153846153846
+Evaluation,all,3510,FLUX VAE,none,noise_s10,1586,8,0.45185185185185184
+Evaluation,all,3510,FLUX VAE,none,jpeg_q95,2337,6,0.6658119658119658
+Evaluation,all,3510,FLUX VAE,none,jpeg_q75,2299,7,0.654985754985755
+Evaluation,all,3510,FLUX VAE,none,jpeg_q50,1976,6,0.562962962962963
+Evaluation,all,3510,FLUX VAE,none,noise_s50,1324,6,0.3772079772079772
+Evaluation,all,3510,FLUX VAE,none,noise_s255,1035,6,0.2948717948717949
+Evaluation,all,3510,Both raw,sdxl,class_retaining,2367,10,0.6743589743589744
+Evaluation,all,3510,Both raw,sdxl,class_changing,2376,11,0.676923076923077
+Evaluation,all,3510,Both raw,sdxl,color_change,2337,12,0.6658119658119658
+Evaluation,all,3510,Both raw,sdxl,material_change,2345,12,0.6680911680911681
+Evaluation,all,3510,Both raw,sdxl,pattern_change,2335,13,0.6652421652421653
+Evaluation,all,3510,Both raw,sdxl,object_removal,2302,11,0.6558404558404558
+Evaluation,all,3510,Both raw,flux_fill,class_retaining,2956,10,0.8421652421652421
+Evaluation,all,3510,Both raw,flux_fill,class_changing,3012,11,0.8581196581196581
+Evaluation,all,3510,Both raw,flux_fill,color_change,2943,12,0.8384615384615385
+Evaluation,all,3510,Both raw,flux_fill,material_change,3017,11,0.8595441595441595
+Evaluation,all,3510,Both raw,flux_fill,pattern_change,2959,10,0.843019943019943
+Evaluation,all,3510,Both raw,flux_fill,object_removal,2953,11,0.8413105413105413
+Evaluation,all,3510,Both raw,none,blur_s1,1846,12,0.5259259259259259
+Evaluation,all,3510,Both raw,none,blur_s2,2508,10,0.7145299145299145
+Evaluation,all,3510,Both raw,none,blur_s4,2527,11,0.7199430199430199
+Evaluation,all,3510,Both raw,none,noise_s2,1909,11,0.5438746438746439
+Evaluation,all,3510,Both raw,none,noise_s5,1699,11,0.48404558404558407
+Evaluation,all,3510,Both raw,none,noise_s10,1583,13,0.450997150997151
+Evaluation,all,3510,Both raw,none,jpeg_q95,2331,11,0.6641025641025641
+Evaluation,all,3510,Both raw,none,jpeg_q75,2295,12,0.6538461538461539
+Evaluation,all,3510,Both raw,none,jpeg_q50,1972,11,0.5618233618233618
+Evaluation,all,3510,Both raw,none,noise_s50,1321,11,0.37635327635327637
+Evaluation,all,3510,Both raw,none,noise_s255,1033,9,0.29430199430199433
+Evaluation,all,3510,Both standardized,sdxl,class_retaining,2859,7,0.8145299145299145
+Evaluation,all,3510,Both standardized,sdxl,class_changing,2889,7,0.823076923076923
+Evaluation,all,3510,Both standardized,sdxl,color_change,2847,8,0.8111111111111111
+Evaluation,all,3510,Both standardized,sdxl,material_change,2862,8,0.8153846153846154
+Evaluation,all,3510,Both standardized,sdxl,pattern_change,2860,9,0.8148148148148148
+Evaluation,all,3510,Both standardized,sdxl,object_removal,2811,9,0.8008547008547009
+Evaluation,all,3510,Both standardized,flux_fill,class_retaining,2840,7,0.8091168091168092
+Evaluation,all,3510,Both standardized,flux_fill,class_changing,2883,8,0.8213675213675213
+Evaluation,all,3510,Both standardized,flux_fill,color_change,2796,11,0.7965811965811965
+Evaluation,all,3510,Both standardized,flux_fill,material_change,2878,8,0.81994301994302
+Evaluation,all,3510,Both standardized,flux_fill,pattern_change,2812,9,0.8011396011396011
+Evaluation,all,3510,Both standardized,flux_fill,object_removal,2825,8,0.8048433048433048
+Evaluation,all,3510,Both standardized,none,blur_s1,1366,11,0.3891737891737892
+Evaluation,all,3510,Both standardized,none,blur_s2,1871,6,0.5330484330484331
+Evaluation,all,3510,Both standardized,none,blur_s4,2025,8,0.5769230769230769
+Evaluation,all,3510,Both standardized,none,noise_s2,1948,11,0.554985754985755
+Evaluation,all,3510,Both standardized,none,noise_s5,1901,13,0.5415954415954416
+Evaluation,all,3510,Both standardized,none,noise_s10,1909,12,0.5438746438746439
+Evaluation,all,3510,Both standardized,none,jpeg_q95,2362,12,0.672934472934473
+Evaluation,all,3510,Both standardized,none,jpeg_q75,2446,9,0.6968660968660969
+Evaluation,all,3510,Both standardized,none,jpeg_q50,2184,10,0.6222222222222222
+Evaluation,all,3510,Both standardized,none,noise_s50,1896,8,0.5401709401709401
+Evaluation,all,3510,Both standardized,none,noise_s255,1251,6,0.3564102564102564
+Evaluation,small,1826,AEROBLADE,sdxl,class_retaining,742,94,0.4063526834611172
+Evaluation,small,1826,AEROBLADE,sdxl,class_changing,751,93,0.4112814895947426
+Evaluation,small,1826,AEROBLADE,sdxl,color_change,740,111,0.40525739320920046
+Evaluation,small,1826,AEROBLADE,sdxl,material_change,749,90,0.41018619934282585
+Evaluation,small,1826,AEROBLADE,sdxl,pattern_change,744,93,0.40744797371303393
+Evaluation,small,1826,AEROBLADE,sdxl,object_removal,537,82,0.2940854326396495
+Evaluation,small,1826,AEROBLADE,flux_fill,class_retaining,918,126,0.5027382256297919
+Evaluation,small,1826,AEROBLADE,flux_fill,class_changing,848,140,0.4644030668127054
+Evaluation,small,1826,AEROBLADE,flux_fill,color_change,1137,102,0.6226725082146769
+Evaluation,small,1826,AEROBLADE,flux_fill,material_change,748,92,0.40963855421686746
+Evaluation,small,1826,AEROBLADE,flux_fill,pattern_change,633,99,0.3466593647316539
+Evaluation,small,1826,AEROBLADE,flux_fill,object_removal,744,111,0.40744797371303393
+Evaluation,small,1826,AEROBLADE,none,blur_s1,1819,2,0.9961664841182913
+Evaluation,small,1826,AEROBLADE,none,blur_s2,1815,1,0.9939759036144579
+Evaluation,small,1826,AEROBLADE,none,blur_s4,1805,4,0.988499452354874
+Evaluation,small,1826,AEROBLADE,none,noise_s2,12,279,0.0065717415115005475
+Evaluation,small,1826,AEROBLADE,none,noise_s5,0,20,0.0
+Evaluation,small,1826,AEROBLADE,none,noise_s10,0,1,0.0
+Evaluation,small,1826,AEROBLADE,none,jpeg_q95,41,560,0.022453450164293537
+Evaluation,small,1826,AEROBLADE,none,jpeg_q75,138,182,0.0755750273822563
+Evaluation,small,1826,AEROBLADE,none,jpeg_q50,148,102,0.08105147864184009
+Evaluation,small,1826,AEROBLADE,none,noise_s50,0,0,0.0
+Evaluation,small,1826,AEROBLADE,none,noise_s255,0,0,0.0
+Evaluation,small,1826,RDD,sdxl,class_retaining,958,0,0.524644030668127
+Evaluation,small,1826,RDD,sdxl,class_changing,1033,0,0.5657174151150055
+Evaluation,small,1826,RDD,sdxl,color_change,941,0,0.5153340635268346
+Evaluation,small,1826,RDD,sdxl,material_change,1014,0,0.5553121577217963
+Evaluation,small,1826,RDD,sdxl,pattern_change,944,0,0.5169769989047097
+Evaluation,small,1826,RDD,sdxl,object_removal,1059,0,0.5799561883899234
+Evaluation,small,1826,RDD,flux_fill,class_retaining,675,0,0.3696604600219058
+Evaluation,small,1826,RDD,flux_fill,class_changing,719,0,0.3937568455640745
+Evaluation,small,1826,RDD,flux_fill,color_change,638,0,0.3493975903614458
+Evaluation,small,1826,RDD,flux_fill,material_change,762,0,0.4173055859802848
+Evaluation,small,1826,RDD,flux_fill,pattern_change,625,0,0.3422782037239869
+Evaluation,small,1826,RDD,flux_fill,object_removal,694,0,0.380065717415115
+Evaluation,small,1826,RDD,none,blur_s1,1327,0,0.7267250821467689
+Evaluation,small,1826,RDD,none,blur_s2,1319,0,0.7223439211391018
+Evaluation,small,1826,RDD,none,blur_s4,1249,0,0.6840087623220154
+Evaluation,small,1826,RDD,none,noise_s2,578,0,0.31653888280394304
+Evaluation,small,1826,RDD,none,noise_s5,366,0,0.2004381161007667
+Evaluation,small,1826,RDD,none,noise_s10,300,0,0.16429353778751368
+Evaluation,small,1826,RDD,none,jpeg_q95,862,0,0.4720700985761227
+Evaluation,small,1826,RDD,none,jpeg_q75,728,0,0.39868565169769987
+Evaluation,small,1826,RDD,none,jpeg_q50,603,0,0.3302300109529025
+Evaluation,small,1826,RDD,none,noise_s50,890,0,0.4874041621029573
+Evaluation,small,1826,RDD,none,noise_s255,1226,0,0.6714129244249726
+Evaluation,small,1826,RIGID,sdxl,class_retaining,1129,0,0.6182913472070098
+Evaluation,small,1826,RIGID,sdxl,class_changing,1232,1,0.6746987951807228
+Evaluation,small,1826,RIGID,sdxl,color_change,1129,0,0.6182913472070098
+Evaluation,small,1826,RIGID,sdxl,material_change,1164,0,0.6374589266155531
+Evaluation,small,1826,RIGID,sdxl,pattern_change,1125,0,0.6161007667031764
+Evaluation,small,1826,RIGID,sdxl,object_removal,1231,0,0.6741511500547646
+Evaluation,small,1826,RIGID,flux_fill,class_retaining,939,0,0.5142387732749178
+Evaluation,small,1826,RIGID,flux_fill,class_changing,986,0,0.5399780941949617
+Evaluation,small,1826,RIGID,flux_fill,color_change,885,0,0.4846659364731654
+Evaluation,small,1826,RIGID,flux_fill,material_change,904,0,0.4950711938663746
+Evaluation,small,1826,RIGID,flux_fill,pattern_change,915,0,0.5010952902519168
+Evaluation,small,1826,RIGID,flux_fill,object_removal,996,0,0.5454545454545454
+Evaluation,small,1826,RIGID,none,blur_s1,1226,0,0.6714129244249726
+Evaluation,small,1826,RIGID,none,blur_s2,1298,0,0.7108433734939759
+Evaluation,small,1826,RIGID,none,blur_s4,1441,0,0.7891566265060241
+Evaluation,small,1826,RIGID,none,noise_s2,838,4,0.4589266155531216
+Evaluation,small,1826,RIGID,none,noise_s5,780,1,0.42716319824753557
+Evaluation,small,1826,RIGID,none,noise_s10,763,0,0.4178532311062432
+Evaluation,small,1826,RIGID,none,jpeg_q95,888,2,0.48630887185104055
+Evaluation,small,1826,RIGID,none,jpeg_q75,849,2,0.4649507119386637
+Evaluation,small,1826,RIGID,none,jpeg_q50,860,0,0.4709748083242059
+Evaluation,small,1826,RIGID,none,noise_s50,1186,0,0.6495071193866374
+Evaluation,small,1826,RIGID,none,noise_s255,1099,0,0.6018619934282585
+Evaluation,small,1826,SDXL VAE,sdxl,class_retaining,1353,2,0.7409638554216867
+Evaluation,small,1826,SDXL VAE,sdxl,class_changing,1350,2,0.7393209200438116
+Evaluation,small,1826,SDXL VAE,sdxl,color_change,1359,3,0.744249726177437
+Evaluation,small,1826,SDXL VAE,sdxl,material_change,1360,3,0.7447973713033954
+Evaluation,small,1826,SDXL VAE,sdxl,pattern_change,1374,3,0.7524644030668127
+Evaluation,small,1826,SDXL VAE,sdxl,object_removal,1332,2,0.7294633077765608
+Evaluation,small,1826,SDXL VAE,flux_fill,class_retaining,1243,2,0.6807228915662651
+Evaluation,small,1826,SDXL VAE,flux_fill,class_changing,1209,3,0.6621029572836802
+Evaluation,small,1826,SDXL VAE,flux_fill,color_change,1195,3,0.6544359255202629
+Evaluation,small,1826,SDXL VAE,flux_fill,material_change,1238,2,0.6779846659364732
+Evaluation,small,1826,SDXL VAE,flux_fill,pattern_change,1172,1,0.6418400876232202
+Evaluation,small,1826,SDXL VAE,flux_fill,object_removal,1210,2,0.6626506024096386
+Evaluation,small,1826,SDXL VAE,none,blur_s1,670,3,0.3669222343921139
+Evaluation,small,1826,SDXL VAE,none,blur_s2,765,1,0.4189485213581599
+Evaluation,small,1826,SDXL VAE,none,blur_s4,868,3,0.47535596933187296
+Evaluation,small,1826,SDXL VAE,none,noise_s2,1049,3,0.5744797371303395
+Evaluation,small,1826,SDXL VAE,none,noise_s5,1122,3,0.6144578313253012
+Evaluation,small,1826,SDXL VAE,none,noise_s10,1161,2,0.635815991237678
+Evaluation,small,1826,SDXL VAE,none,jpeg_q95,1104,3,0.6046002190580504
+Evaluation,small,1826,SDXL VAE,none,jpeg_q75,1192,2,0.6527929901423878
+Evaluation,small,1826,SDXL VAE,none,jpeg_q50,1199,2,0.6566265060240963
+Evaluation,small,1826,SDXL VAE,none,noise_s50,1256,2,0.687842278203724
+Evaluation,small,1826,SDXL VAE,none,noise_s255,1078,2,0.5903614457831325
+Evaluation,small,1826,FLUX VAE,sdxl,class_retaining,1175,2,0.6434830230010953
+Evaluation,small,1826,FLUX VAE,sdxl,class_changing,1195,1,0.6544359255202629
+Evaluation,small,1826,FLUX VAE,sdxl,color_change,1169,2,0.640197152245345
+Evaluation,small,1826,FLUX VAE,sdxl,material_change,1173,1,0.6423877327491785
+Evaluation,small,1826,FLUX VAE,sdxl,pattern_change,1167,2,0.6391018619934282
+Evaluation,small,1826,FLUX VAE,sdxl,object_removal,1157,0,0.6336254107338445
+Evaluation,small,1826,FLUX VAE,flux_fill,class_retaining,1369,1,0.7497261774370209
+Evaluation,small,1826,FLUX VAE,flux_fill,class_changing,1417,1,0.776013143483023
+Evaluation,small,1826,FLUX VAE,flux_fill,color_change,1343,2,0.735487404162103
+Evaluation,small,1826,FLUX VAE,flux_fill,material_change,1426,1,0.7809419496166484
+Evaluation,small,1826,FLUX VAE,flux_fill,pattern_change,1365,1,0.7475355969331873
+Evaluation,small,1826,FLUX VAE,flux_fill,object_removal,1366,1,0.7480832420591457
+Evaluation,small,1826,FLUX VAE,none,blur_s1,951,1,0.5208105147864184
+Evaluation,small,1826,FLUX VAE,none,blur_s2,1244,2,0.6812705366922235
+Evaluation,small,1826,FLUX VAE,none,blur_s4,1262,2,0.6911281489594743
+Evaluation,small,1826,FLUX VAE,none,noise_s2,1017,1,0.5569550930996714
+Evaluation,small,1826,FLUX VAE,none,noise_s5,985,1,0.5394304490690033
+Evaluation,small,1826,FLUX VAE,none,noise_s10,924,3,0.5060240963855421
+Evaluation,small,1826,FLUX VAE,none,jpeg_q95,1109,1,0.6073384446878423
+Evaluation,small,1826,FLUX VAE,none,jpeg_q75,1123,1,0.6150054764512596
+Evaluation,small,1826,FLUX VAE,none,jpeg_q50,1003,1,0.5492880613362541
+Evaluation,small,1826,FLUX VAE,none,noise_s50,812,1,0.44468784227820374
+Evaluation,small,1826,FLUX VAE,none,noise_s255,733,1,0.4014238773274918
+Evaluation,small,1826,Both raw,sdxl,class_retaining,1174,3,0.6429353778751369
+Evaluation,small,1826,Both raw,sdxl,class_changing,1193,3,0.6533406352683461
+Evaluation,small,1826,Both raw,sdxl,color_change,1167,4,0.6391018619934282
+Evaluation,small,1826,Both raw,sdxl,material_change,1174,3,0.6429353778751369
+Evaluation,small,1826,Both raw,sdxl,pattern_change,1165,4,0.6380065717415115
+Evaluation,small,1826,Both raw,sdxl,object_removal,1156,2,0.6330777656078861
+Evaluation,small,1826,Both raw,flux_fill,class_retaining,1367,3,0.7486308871851041
+Evaluation,small,1826,Both raw,flux_fill,class_changing,1415,3,0.7749178532311063
+Evaluation,small,1826,Both raw,flux_fill,color_change,1342,4,0.7349397590361446
+Evaluation,small,1826,Both raw,flux_fill,material_change,1424,3,0.7798466593647316
+Evaluation,small,1826,Both raw,flux_fill,pattern_change,1363,2,0.7464403066812705
+Evaluation,small,1826,Both raw,flux_fill,object_removal,1364,3,0.7469879518072289
+Evaluation,small,1826,Both raw,none,blur_s1,950,3,0.52026286966046
+Evaluation,small,1826,Both raw,none,blur_s2,1243,3,0.6807228915662651
+Evaluation,small,1826,Both raw,none,blur_s4,1259,4,0.6894852135815991
+Evaluation,small,1826,Both raw,none,noise_s2,1016,3,0.556407447973713
+Evaluation,small,1826,Both raw,none,noise_s5,984,3,0.5388828039430449
+Evaluation,small,1826,Both raw,none,noise_s10,923,5,0.5054764512595837
+Evaluation,small,1826,Both raw,none,jpeg_q95,1107,3,0.6062431544359255
+Evaluation,small,1826,Both raw,none,jpeg_q75,1122,3,0.6144578313253012
+Evaluation,small,1826,Both raw,none,jpeg_q50,1002,3,0.5487404162102957
+Evaluation,small,1826,Both raw,none,noise_s50,811,3,0.44414019715224534
+Evaluation,small,1826,Both raw,none,noise_s255,733,3,0.4014238773274918
+Evaluation,small,1826,Both standardized,sdxl,class_retaining,1295,3,0.7092004381161008
+Evaluation,small,1826,Both standardized,sdxl,class_changing,1313,2,0.7190580503833516
+Evaluation,small,1826,Both standardized,sdxl,color_change,1295,3,0.7092004381161008
+Evaluation,small,1826,Both standardized,sdxl,material_change,1296,3,0.7097480832420592
+Evaluation,small,1826,Both standardized,sdxl,pattern_change,1298,4,0.7108433734939759
+Evaluation,small,1826,Both standardized,sdxl,object_removal,1282,2,0.7020810514786419
+Evaluation,small,1826,Both standardized,flux_fill,class_retaining,1318,2,0.7217962760131434
+Evaluation,small,1826,Both standardized,flux_fill,class_changing,1331,2,0.7289156626506024
+Evaluation,small,1826,Both standardized,flux_fill,color_change,1259,4,0.6894852135815991
+Evaluation,small,1826,Both standardized,flux_fill,material_change,1341,2,0.7343921139101862
+Evaluation,small,1826,Both standardized,flux_fill,pattern_change,1296,1,0.7097480832420592
+Evaluation,small,1826,Both standardized,flux_fill,object_removal,1305,2,0.7146768893756845
+Evaluation,small,1826,Both standardized,none,blur_s1,750,3,0.41073384446878425
+Evaluation,small,1826,Both standardized,none,blur_s2,953,1,0.5219058050383352
+Evaluation,small,1826,Both standardized,none,blur_s4,1018,3,0.5575027382256298
+Evaluation,small,1826,Both standardized,none,noise_s2,1012,3,0.5542168674698795
+Evaluation,small,1826,Both standardized,none,noise_s5,1017,3,0.5569550930996714
+Evaluation,small,1826,Both standardized,none,noise_s10,1004,4,0.5498357064622125
+Evaluation,small,1826,Both standardized,none,jpeg_q95,1105,3,0.6051478641840088
+Evaluation,small,1826,Both standardized,none,jpeg_q75,1178,2,0.6451259583789705
+Evaluation,small,1826,Both standardized,none,jpeg_q50,1127,2,0.617196056955093
+Evaluation,small,1826,Both standardized,none,noise_s50,1070,2,0.5859802847754655
+Evaluation,small,1826,Both standardized,none,noise_s255,929,2,0.5087623220153341
+Evaluation,medium,1058,AEROBLADE,sdxl,class_retaining,681,18,0.6436672967863895
+Evaluation,medium,1058,AEROBLADE,sdxl,class_changing,713,12,0.6739130434782609
+Evaluation,medium,1058,AEROBLADE,sdxl,color_change,701,8,0.6625708884688091
+Evaluation,medium,1058,AEROBLADE,sdxl,material_change,688,15,0.6502835538752363
+Evaluation,medium,1058,AEROBLADE,sdxl,pattern_change,714,13,0.6748582230623819
+Evaluation,medium,1058,AEROBLADE,sdxl,object_removal,501,15,0.4735349716446125
+Evaluation,medium,1058,AEROBLADE,flux_fill,class_retaining,588,20,0.555765595463138
+Evaluation,medium,1058,AEROBLADE,flux_fill,class_changing,549,20,0.5189035916824196
+Evaluation,medium,1058,AEROBLADE,flux_fill,color_change,685,28,0.6474480151228733
+Evaluation,medium,1058,AEROBLADE,flux_fill,material_change,447,16,0.4224952741020794
+Evaluation,medium,1058,AEROBLADE,flux_fill,pattern_change,494,23,0.4669187145557656
+Evaluation,medium,1058,AEROBLADE,flux_fill,object_removal,430,22,0.4064272211720227
+Evaluation,medium,1058,AEROBLADE,none,blur_s1,1057,0,0.999054820415879
+Evaluation,medium,1058,AEROBLADE,none,blur_s2,1057,0,0.999054820415879
+Evaluation,medium,1058,AEROBLADE,none,blur_s4,1056,1,0.998109640831758
+Evaluation,medium,1058,AEROBLADE,none,noise_s2,0,7,0.0
+Evaluation,medium,1058,AEROBLADE,none,noise_s5,0,0,0.0
+Evaluation,medium,1058,AEROBLADE,none,noise_s10,0,0,0.0
+Evaluation,medium,1058,AEROBLADE,none,jpeg_q95,33,53,0.031190926275992438
+Evaluation,medium,1058,AEROBLADE,none,jpeg_q75,143,24,0.13516068052930058
+Evaluation,medium,1058,AEROBLADE,none,jpeg_q50,165,15,0.15595463137996218
+Evaluation,medium,1058,AEROBLADE,none,noise_s50,0,0,0.0
+Evaluation,medium,1058,AEROBLADE,none,noise_s255,0,0,0.0
+Evaluation,medium,1058,RDD,sdxl,class_retaining,590,0,0.55765595463138
+Evaluation,medium,1058,RDD,sdxl,class_changing,638,0,0.6030245746691871
+Evaluation,medium,1058,RDD,sdxl,color_change,579,0,0.5472589792060492
+Evaluation,medium,1058,RDD,sdxl,material_change,642,0,0.6068052930056711
+Evaluation,medium,1058,RDD,sdxl,pattern_change,557,0,0.5264650283553876
+Evaluation,medium,1058,RDD,sdxl,object_removal,682,0,0.6446124763705104
+Evaluation,medium,1058,RDD,flux_fill,class_retaining,318,0,0.3005671077504726
+Evaluation,medium,1058,RDD,flux_fill,class_changing,386,0,0.3648393194706994
+Evaluation,medium,1058,RDD,flux_fill,color_change,323,0,0.3052930056710775
+Evaluation,medium,1058,RDD,flux_fill,material_change,374,0,0.3534971644612476
+Evaluation,medium,1058,RDD,flux_fill,pattern_change,279,0,0.2637051039697543
+Evaluation,medium,1058,RDD,flux_fill,object_removal,338,0,0.31947069943289225
+Evaluation,medium,1058,RDD,none,blur_s1,937,0,0.8856332703213611
+Evaluation,medium,1058,RDD,none,blur_s2,966,0,0.9130434782608695
+Evaluation,medium,1058,RDD,none,blur_s4,931,0,0.8799621928166351
+Evaluation,medium,1058,RDD,none,noise_s2,226,0,0.21361058601134217
+Evaluation,medium,1058,RDD,none,noise_s5,101,0,0.09546313799621928
+Evaluation,medium,1058,RDD,none,noise_s10,91,0,0.08601134215500945
+Evaluation,medium,1058,RDD,none,jpeg_q95,437,0,0.41304347826086957
+Evaluation,medium,1058,RDD,none,jpeg_q75,321,0,0.30340264650283555
+Evaluation,medium,1058,RDD,none,jpeg_q50,206,0,0.1947069943289225
+Evaluation,medium,1058,RDD,none,noise_s50,488,0,0.4612476370510397
+Evaluation,medium,1058,RDD,none,noise_s255,910,0,0.8601134215500945
+Evaluation,medium,1058,RIGID,sdxl,class_retaining,746,0,0.7051039697542533
+Evaluation,medium,1058,RIGID,sdxl,class_changing,793,0,0.7495274102079396
+Evaluation,medium,1058,RIGID,sdxl,color_change,727,0,0.6871455576559546
+Evaluation,medium,1058,RIGID,sdxl,material_change,772,0,0.7296786389413988
+Evaluation,medium,1058,RIGID,sdxl,pattern_change,731,0,0.6909262759924386
+Evaluation,medium,1058,RIGID,sdxl,object_removal,832,0,0.7863894139886578
+Evaluation,medium,1058,RIGID,flux_fill,class_retaining,571,0,0.5396975425330813
+Evaluation,medium,1058,RIGID,flux_fill,class_changing,623,0,0.5888468809073724
+Evaluation,medium,1058,RIGID,flux_fill,color_change,579,0,0.5472589792060492
+Evaluation,medium,1058,RIGID,flux_fill,material_change,575,0,0.5434782608695652
+Evaluation,medium,1058,RIGID,flux_fill,pattern_change,543,0,0.5132325141776938
+Evaluation,medium,1058,RIGID,flux_fill,object_removal,654,0,0.6181474480151229
+Evaluation,medium,1058,RIGID,none,blur_s1,785,0,0.7419659735349716
+Evaluation,medium,1058,RIGID,none,blur_s2,858,0,0.8109640831758034
+Evaluation,medium,1058,RIGID,none,blur_s4,945,0,0.8931947069943289
+Evaluation,medium,1058,RIGID,none,noise_s2,481,0,0.4546313799621928
+Evaluation,medium,1058,RIGID,none,noise_s5,335,1,0.3166351606805293
+Evaluation,medium,1058,RIGID,none,noise_s10,321,0,0.30340264650283555
+Evaluation,medium,1058,RIGID,none,jpeg_q95,444,0,0.41965973534971646
+Evaluation,medium,1058,RIGID,none,jpeg_q75,424,0,0.4007561436672968
+Evaluation,medium,1058,RIGID,none,jpeg_q50,441,0,0.4168241965973535
+Evaluation,medium,1058,RIGID,none,noise_s50,667,0,0.6304347826086957
+Evaluation,medium,1058,RIGID,none,noise_s255,719,0,0.6795841209829868
+Evaluation,medium,1058,SDXL VAE,sdxl,class_retaining,983,2,0.9291115311909263
+Evaluation,medium,1058,SDXL VAE,sdxl,class_changing,992,2,0.9376181474480151
+Evaluation,medium,1058,SDXL VAE,sdxl,color_change,970,2,0.9168241965973535
+Evaluation,medium,1058,SDXL VAE,sdxl,material_change,979,2,0.9253308128544423
+Evaluation,medium,1058,SDXL VAE,sdxl,pattern_change,984,2,0.9300567107750473
+Evaluation,medium,1058,SDXL VAE,sdxl,object_removal,946,3,0.8941398865784499
+Evaluation,medium,1058,SDXL VAE,flux_fill,class_retaining,819,3,0.774102079395085
+Evaluation,medium,1058,SDXL VAE,flux_fill,class_changing,808,3,0.7637051039697542
+Evaluation,medium,1058,SDXL VAE,flux_fill,color_change,827,3,0.781663516068053
+Evaluation,medium,1058,SDXL VAE,flux_fill,material_change,813,2,0.7684310018903592
+Evaluation,medium,1058,SDXL VAE,flux_fill,pattern_change,793,4,0.7495274102079396
+Evaluation,medium,1058,SDXL VAE,flux_fill,object_removal,790,2,0.7466918714555766
+Evaluation,medium,1058,SDXL VAE,none,blur_s1,311,3,0.2939508506616257
+Evaluation,medium,1058,SDXL VAE,none,blur_s2,399,3,0.3771266540642722
+Evaluation,medium,1058,SDXL VAE,none,blur_s4,500,3,0.4725897920604915
+Evaluation,medium,1058,SDXL VAE,none,noise_s2,621,3,0.5869565217391305
+Evaluation,medium,1058,SDXL VAE,none,noise_s5,673,4,0.6361058601134215
+Evaluation,medium,1058,SDXL VAE,none,noise_s10,703,4,0.6644612476370511
+Evaluation,medium,1058,SDXL VAE,none,jpeg_q95,735,4,0.6947069943289225
+Evaluation,medium,1058,SDXL VAE,none,jpeg_q75,789,3,0.7457466918714556
+Evaluation,medium,1058,SDXL VAE,none,jpeg_q50,728,3,0.6880907372400756
+Evaluation,medium,1058,SDXL VAE,none,noise_s50,660,3,0.6238185255198487
+Evaluation,medium,1058,SDXL VAE,none,noise_s255,382,2,0.3610586011342155
+Evaluation,medium,1058,FLUX VAE,sdxl,class_retaining,725,3,0.6852551984877127
+Evaluation,medium,1058,FLUX VAE,sdxl,class_changing,712,3,0.6729678638941399
+Evaluation,medium,1058,FLUX VAE,sdxl,color_change,711,3,0.6720226843100189
+Evaluation,medium,1058,FLUX VAE,sdxl,material_change,709,4,0.6701323251417769
+Evaluation,medium,1058,FLUX VAE,sdxl,pattern_change,696,3,0.6578449905482041
+Evaluation,medium,1058,FLUX VAE,sdxl,object_removal,690,4,0.6521739130434783
+Evaluation,medium,1058,FLUX VAE,flux_fill,class_retaining,980,4,0.9262759924385633
+Evaluation,medium,1058,FLUX VAE,flux_fill,class_changing,988,3,0.9338374291115312
+Evaluation,medium,1058,FLUX VAE,flux_fill,color_change,991,3,0.9366729678638941
+Evaluation,medium,1058,FLUX VAE,flux_fill,material_change,983,3,0.9291115311909263
+Evaluation,medium,1058,FLUX VAE,flux_fill,pattern_change,983,3,0.9291115311909263
+Evaluation,medium,1058,FLUX VAE,flux_fill,object_removal,985,3,0.9310018903591682
+Evaluation,medium,1058,FLUX VAE,none,blur_s1,553,4,0.5226843100189036
+Evaluation,medium,1058,FLUX VAE,none,blur_s2,783,3,0.7400756143667296
+Evaluation,medium,1058,FLUX VAE,none,blur_s4,792,3,0.7485822306238186
+Evaluation,medium,1058,FLUX VAE,none,noise_s2,578,3,0.5463137996219282
+Evaluation,medium,1058,FLUX VAE,none,noise_s5,486,3,0.45935727788279773
+Evaluation,medium,1058,FLUX VAE,none,noise_s10,451,3,0.42627599243856334
+Evaluation,medium,1058,FLUX VAE,none,jpeg_q95,750,3,0.7088846880907372
+Evaluation,medium,1058,FLUX VAE,none,jpeg_q75,712,4,0.6729678638941399
+Evaluation,medium,1058,FLUX VAE,none,jpeg_q50,602,3,0.5689981096408318
+Evaluation,medium,1058,FLUX VAE,none,noise_s50,365,3,0.3449905482041588
+Evaluation,medium,1058,FLUX VAE,none,noise_s255,246,3,0.23251417769376181
+Evaluation,medium,1058,Both raw,sdxl,class_retaining,727,5,0.6871455576559546
+Evaluation,medium,1058,Both raw,sdxl,class_changing,720,5,0.6805293005671077
+Evaluation,medium,1058,Both raw,sdxl,color_change,716,5,0.6767485822306238
+Evaluation,medium,1058,Both raw,sdxl,material_change,712,6,0.6729678638941399
+Evaluation,medium,1058,Both raw,sdxl,pattern_change,701,5,0.6625708884688091
+Evaluation,medium,1058,Both raw,sdxl,object_removal,694,6,0.6559546313799622
+Evaluation,medium,1058,Both raw,flux_fill,class_retaining,978,5,0.9243856332703214
+Evaluation,medium,1058,Both raw,flux_fill,class_changing,986,5,0.9319470699432892
+Evaluation,medium,1058,Both raw,flux_fill,color_change,989,5,0.9347826086956522
+Evaluation,medium,1058,Both raw,flux_fill,material_change,981,5,0.9272211720226843
+Evaluation,medium,1058,Both raw,flux_fill,pattern_change,981,5,0.9272211720226843
+Evaluation,medium,1058,Both raw,flux_fill,object_removal,982,5,0.9281663516068053
+Evaluation,medium,1058,Both raw,none,blur_s1,550,6,0.5198487712665406
+Evaluation,medium,1058,Both raw,none,blur_s2,781,5,0.7381852551984878
+Evaluation,medium,1058,Both raw,none,blur_s4,790,5,0.7466918714555766
+Evaluation,medium,1058,Both raw,none,noise_s2,576,5,0.5444234404536862
+Evaluation,medium,1058,Both raw,none,noise_s5,485,5,0.45841209829867674
+Evaluation,medium,1058,Both raw,none,noise_s10,449,5,0.42438563327032136
+Evaluation,medium,1058,Both raw,none,jpeg_q95,747,5,0.7060491493383743
+Evaluation,medium,1058,Both raw,none,jpeg_q75,710,6,0.6710775047258979
+Evaluation,medium,1058,Both raw,none,jpeg_q50,600,5,0.5671077504725898
+Evaluation,medium,1058,Both raw,none,noise_s50,363,5,0.3431001890359168
+Evaluation,medium,1058,Both raw,none,noise_s255,244,4,0.23062381852551986
+Evaluation,medium,1058,Both standardized,sdxl,class_retaining,951,3,0.8988657844990549
+Evaluation,medium,1058,Both standardized,sdxl,class_changing,965,3,0.9120982986767486
+Evaluation,medium,1058,Both standardized,sdxl,color_change,938,3,0.8865784499054821
+Evaluation,medium,1058,Both standardized,sdxl,material_change,952,3,0.8998109640831758
+Evaluation,medium,1058,Both standardized,sdxl,pattern_change,950,3,0.8979206049149339
+Evaluation,medium,1058,Both standardized,sdxl,object_removal,924,5,0.8733459357277883
+Evaluation,medium,1058,Both standardized,flux_fill,class_retaining,934,4,0.8827977315689981
+Evaluation,medium,1058,Both standardized,flux_fill,class_changing,954,4,0.9017013232514177
+Evaluation,medium,1058,Both standardized,flux_fill,color_change,938,4,0.8865784499054821
+Evaluation,medium,1058,Both standardized,flux_fill,material_change,940,3,0.888468809073724
+Evaluation,medium,1058,Both standardized,flux_fill,pattern_change,921,5,0.8705103969754253
+Evaluation,medium,1058,Both standardized,flux_fill,object_removal,933,3,0.8818525519848771
+Evaluation,medium,1058,Both standardized,none,blur_s1,395,5,0.3733459357277883
+Evaluation,medium,1058,Both standardized,none,blur_s2,567,4,0.5359168241965974
+Evaluation,medium,1058,Both standardized,none,blur_s4,609,4,0.5756143667296786
+Evaluation,medium,1058,Both standardized,none,noise_s2,569,4,0.5378071833648393
+Evaluation,medium,1058,Both standardized,none,noise_s5,560,5,0.5293005671077504
+Evaluation,medium,1058,Both standardized,none,noise_s10,587,5,0.554820415879017
+Evaluation,medium,1058,Both standardized,none,jpeg_q95,752,5,0.7107750472589792
+Evaluation,medium,1058,Both standardized,none,jpeg_q75,767,4,0.724952741020794
+Evaluation,medium,1058,Both standardized,none,jpeg_q50,659,4,0.6228733459357277
+Evaluation,medium,1058,Both standardized,none,noise_s50,547,4,0.5170132325141777
+Evaluation,medium,1058,Both standardized,none,noise_s255,283,3,0.2674858223062382
+Evaluation,large,626,AEROBLADE,sdxl,class_retaining,511,1,0.8162939297124601
+Evaluation,large,626,AEROBLADE,sdxl,class_changing,523,3,0.8354632587859425
+Evaluation,large,626,AEROBLADE,sdxl,color_change,500,3,0.7987220447284346
+Evaluation,large,626,AEROBLADE,sdxl,material_change,515,4,0.8226837060702875
+Evaluation,large,626,AEROBLADE,sdxl,pattern_change,539,0,0.8610223642172524
+Evaluation,large,626,AEROBLADE,sdxl,object_removal,390,4,0.6230031948881789
+Evaluation,large,626,AEROBLADE,flux_fill,class_retaining,346,8,0.5527156549520766
+Evaluation,large,626,AEROBLADE,flux_fill,class_changing,316,4,0.5047923322683706
+Evaluation,large,626,AEROBLADE,flux_fill,color_change,373,5,0.5958466453674122
+Evaluation,large,626,AEROBLADE,flux_fill,material_change,259,1,0.41373801916932906
+Evaluation,large,626,AEROBLADE,flux_fill,pattern_change,307,4,0.4904153354632588
+Evaluation,large,626,AEROBLADE,flux_fill,object_removal,256,6,0.40894568690095845
+Evaluation,large,626,AEROBLADE,none,blur_s1,626,0,1.0
+Evaluation,large,626,AEROBLADE,none,blur_s2,626,0,1.0
+Evaluation,large,626,AEROBLADE,none,blur_s4,626,0,1.0
+Evaluation,large,626,AEROBLADE,none,noise_s2,1,0,0.001597444089456869
+Evaluation,large,626,AEROBLADE,none,noise_s5,0,0,0.0
+Evaluation,large,626,AEROBLADE,none,noise_s10,0,0,0.0
+Evaluation,large,626,AEROBLADE,none,jpeg_q95,30,24,0.04792332268370607
+Evaluation,large,626,AEROBLADE,none,jpeg_q75,100,8,0.1597444089456869
+Evaluation,large,626,AEROBLADE,none,jpeg_q50,120,5,0.19169329073482427
+Evaluation,large,626,AEROBLADE,none,noise_s50,0,0,0.0
+Evaluation,large,626,AEROBLADE,none,noise_s255,0,0,0.0
+Evaluation,large,626,RDD,sdxl,class_retaining,340,0,0.5431309904153354
+Evaluation,large,626,RDD,sdxl,class_changing,361,0,0.5766773162939297
+Evaluation,large,626,RDD,sdxl,color_change,311,0,0.4968051118210863
+Evaluation,large,626,RDD,sdxl,material_change,343,0,0.547923322683706
+Evaluation,large,626,RDD,sdxl,pattern_change,302,0,0.48242811501597443
+Evaluation,large,626,RDD,sdxl,object_removal,395,0,0.6309904153354633
+Evaluation,large,626,RDD,flux_fill,class_retaining,167,0,0.26677316293929715
+Evaluation,large,626,RDD,flux_fill,class_changing,203,0,0.3242811501597444
+Evaluation,large,626,RDD,flux_fill,color_change,183,0,0.29233226837060705
+Evaluation,large,626,RDD,flux_fill,material_change,208,0,0.33226837060702874
+Evaluation,large,626,RDD,flux_fill,pattern_change,149,0,0.2380191693290735
+Evaluation,large,626,RDD,flux_fill,object_removal,205,0,0.3274760383386581
+Evaluation,large,626,RDD,none,blur_s1,603,0,0.963258785942492
+Evaluation,large,626,RDD,none,blur_s2,618,0,0.987220447284345
+Evaluation,large,626,RDD,none,blur_s4,608,0,0.9712460063897763
+Evaluation,large,626,RDD,none,noise_s2,123,0,0.1964856230031949
+Evaluation,large,626,RDD,none,noise_s5,50,0,0.07987220447284345
+Evaluation,large,626,RDD,none,noise_s10,39,0,0.06230031948881789
+Evaluation,large,626,RDD,none,jpeg_q95,295,0,0.4712460063897764
+Evaluation,large,626,RDD,none,jpeg_q75,184,0,0.2939297124600639
+Evaluation,large,626,RDD,none,jpeg_q50,77,0,0.12300319488817892
+Evaluation,large,626,RDD,none,noise_s50,304,0,0.48562300319488816
+Evaluation,large,626,RDD,none,noise_s255,601,0,0.9600638977635783
+Evaluation,large,626,RIGID,sdxl,class_retaining,481,0,0.768370607028754
+Evaluation,large,626,RIGID,sdxl,class_changing,521,1,0.8322683706070287
+Evaluation,large,626,RIGID,sdxl,color_change,488,0,0.7795527156549521
+Evaluation,large,626,RIGID,sdxl,material_change,496,0,0.792332268370607
+Evaluation,large,626,RIGID,sdxl,pattern_change,470,0,0.7507987220447284
+Evaluation,large,626,RIGID,sdxl,object_removal,533,0,0.8514376996805112
+Evaluation,large,626,RIGID,flux_fill,class_retaining,381,0,0.6086261980830671
+Evaluation,large,626,RIGID,flux_fill,class_changing,427,0,0.6821086261980831
+Evaluation,large,626,RIGID,flux_fill,color_change,401,0,0.6405750798722045
+Evaluation,large,626,RIGID,flux_fill,material_change,374,0,0.597444089456869
+Evaluation,large,626,RIGID,flux_fill,pattern_change,349,0,0.5575079872204473
+Evaluation,large,626,RIGID,flux_fill,object_removal,430,0,0.6869009584664537
+Evaluation,large,626,RIGID,none,blur_s1,487,0,0.7779552715654952
+Evaluation,large,626,RIGID,none,blur_s2,546,0,0.8722044728434505
+Evaluation,large,626,RIGID,none,blur_s4,585,0,0.9345047923322684
+Evaluation,large,626,RIGID,none,noise_s2,217,1,0.3466453674121406
+Evaluation,large,626,RIGID,none,noise_s5,154,0,0.24600638977635783
+Evaluation,large,626,RIGID,none,noise_s10,144,0,0.23003194888178913
+Evaluation,large,626,RIGID,none,jpeg_q95,221,0,0.35303514376996803
+Evaluation,large,626,RIGID,none,jpeg_q75,194,0,0.30990415335463256
+Evaluation,large,626,RIGID,none,jpeg_q50,253,0,0.40415335463258784
+Evaluation,large,626,RIGID,none,noise_s50,376,0,0.6006389776357828
+Evaluation,large,626,RIGID,none,noise_s255,478,0,0.7635782747603834
+Evaluation,large,626,SDXL VAE,sdxl,class_retaining,618,1,0.987220447284345
+Evaluation,large,626,SDXL VAE,sdxl,class_changing,616,1,0.9840255591054313
+Evaluation,large,626,SDXL VAE,sdxl,color_change,616,1,0.9840255591054313
+Evaluation,large,626,SDXL VAE,sdxl,material_change,618,1,0.987220447284345
+Evaluation,large,626,SDXL VAE,sdxl,pattern_change,617,1,0.9856230031948882
+Evaluation,large,626,SDXL VAE,sdxl,object_removal,612,1,0.9776357827476039
+Evaluation,large,626,SDXL VAE,flux_fill,class_retaining,529,2,0.8450479233226837
+Evaluation,large,626,SDXL VAE,flux_fill,class_changing,523,2,0.8354632587859425
+Evaluation,large,626,SDXL VAE,flux_fill,color_change,536,2,0.8562300319488818
+Evaluation,large,626,SDXL VAE,flux_fill,material_change,526,2,0.8402555910543131
+Evaluation,large,626,SDXL VAE,flux_fill,pattern_change,506,2,0.8083067092651757
+Evaluation,large,626,SDXL VAE,flux_fill,object_removal,509,1,0.8130990415335463
+Evaluation,large,626,SDXL VAE,none,blur_s1,146,1,0.23322683706070288
+Evaluation,large,626,SDXL VAE,none,blur_s2,230,1,0.36741214057507987
+Evaluation,large,626,SDXL VAE,none,blur_s4,362,1,0.5782747603833865
+Evaluation,large,626,SDXL VAE,none,noise_s2,425,2,0.6789137380191693
+Evaluation,large,626,SDXL VAE,none,noise_s5,413,3,0.6597444089456869
+Evaluation,large,626,SDXL VAE,none,noise_s10,411,1,0.6565495207667732
+Evaluation,large,626,SDXL VAE,none,jpeg_q95,506,2,0.8083067092651757
+Evaluation,large,626,SDXL VAE,none,jpeg_q75,519,1,0.829073482428115
+Evaluation,large,626,SDXL VAE,none,jpeg_q50,442,2,0.7060702875399361
+Evaluation,large,626,SDXL VAE,none,noise_s50,352,1,0.5623003194888179
+Evaluation,large,626,SDXL VAE,none,noise_s255,77,0,0.12300319488817892
+Evaluation,large,626,FLUX VAE,sdxl,class_retaining,444,1,0.7092651757188498
+Evaluation,large,626,FLUX VAE,sdxl,class_changing,433,2,0.6916932907348243
+Evaluation,large,626,FLUX VAE,sdxl,color_change,433,2,0.6916932907348243
+Evaluation,large,626,FLUX VAE,sdxl,material_change,433,2,0.6916932907348243
+Evaluation,large,626,FLUX VAE,sdxl,pattern_change,438,3,0.6996805111821086
+Evaluation,large,626,FLUX VAE,sdxl,object_removal,425,2,0.6789137380191693
+Evaluation,large,626,FLUX VAE,flux_fill,class_retaining,612,1,0.9776357827476039
+Evaluation,large,626,FLUX VAE,flux_fill,class_changing,612,2,0.9776357827476039
+Evaluation,large,626,FLUX VAE,flux_fill,color_change,613,2,0.9792332268370607
+Evaluation,large,626,FLUX VAE,flux_fill,material_change,613,2,0.9792332268370607
+Evaluation,large,626,FLUX VAE,flux_fill,pattern_change,616,2,0.9840255591054313
+Evaluation,large,626,FLUX VAE,flux_fill,object_removal,608,2,0.9712460063897763
+Evaluation,large,626,FLUX VAE,none,blur_s1,346,2,0.5527156549520766
+Evaluation,large,626,FLUX VAE,none,blur_s2,485,1,0.7747603833865815
+Evaluation,large,626,FLUX VAE,none,blur_s4,479,1,0.7651757188498403
+Evaluation,large,626,FLUX VAE,none,noise_s2,317,2,0.5063897763578274
+Evaluation,large,626,FLUX VAE,none,noise_s5,230,2,0.36741214057507987
+Evaluation,large,626,FLUX VAE,none,noise_s10,211,2,0.33706070287539935
+Evaluation,large,626,FLUX VAE,none,jpeg_q95,478,2,0.7635782747603834
+Evaluation,large,626,FLUX VAE,none,jpeg_q75,464,2,0.7412140575079872
+Evaluation,large,626,FLUX VAE,none,jpeg_q50,371,2,0.5926517571884984
+Evaluation,large,626,FLUX VAE,none,noise_s50,147,2,0.23482428115015974
+Evaluation,large,626,FLUX VAE,none,noise_s255,56,2,0.08945686900958466
+Evaluation,large,626,Both raw,sdxl,class_retaining,466,2,0.744408945686901
+Evaluation,large,626,Both raw,sdxl,class_changing,463,3,0.7396166134185304
+Evaluation,large,626,Both raw,sdxl,color_change,454,3,0.7252396166134185
+Evaluation,large,626,Both raw,sdxl,material_change,459,3,0.7332268370607029
+Evaluation,large,626,Both raw,sdxl,pattern_change,469,4,0.7492012779552716
+Evaluation,large,626,Both raw,sdxl,object_removal,452,3,0.7220447284345048
+Evaluation,large,626,Both raw,flux_fill,class_retaining,611,2,0.9760383386581469
+Evaluation,large,626,Both raw,flux_fill,class_changing,611,3,0.9760383386581469
+Evaluation,large,626,Both raw,flux_fill,color_change,612,3,0.9776357827476039
+Evaluation,large,626,Both raw,flux_fill,material_change,612,3,0.9776357827476039
+Evaluation,large,626,Both raw,flux_fill,pattern_change,615,3,0.9824281150159745
+Evaluation,large,626,Both raw,flux_fill,object_removal,607,3,0.9696485623003195
+Evaluation,large,626,Both raw,none,blur_s1,346,3,0.5527156549520766
+Evaluation,large,626,Both raw,none,blur_s2,484,2,0.7731629392971247
+Evaluation,large,626,Both raw,none,blur_s4,478,2,0.7635782747603834
+Evaluation,large,626,Both raw,none,noise_s2,317,3,0.5063897763578274
+Evaluation,large,626,Both raw,none,noise_s5,230,3,0.36741214057507987
+Evaluation,large,626,Both raw,none,noise_s10,211,3,0.33706070287539935
+Evaluation,large,626,Both raw,none,jpeg_q95,477,3,0.7619808306709265
+Evaluation,large,626,Both raw,none,jpeg_q75,463,3,0.7396166134185304
+Evaluation,large,626,Both raw,none,jpeg_q50,370,3,0.5910543130990416
+Evaluation,large,626,Both raw,none,noise_s50,147,3,0.23482428115015974
+Evaluation,large,626,Both raw,none,noise_s255,56,2,0.08945686900958466
+Evaluation,large,626,Both standardized,sdxl,class_retaining,613,1,0.9792332268370607
+Evaluation,large,626,Both standardized,sdxl,class_changing,611,2,0.9760383386581469
+Evaluation,large,626,Both standardized,sdxl,color_change,614,2,0.9808306709265175
+Evaluation,large,626,Both standardized,sdxl,material_change,614,2,0.9808306709265175
+Evaluation,large,626,Both standardized,sdxl,pattern_change,612,2,0.9776357827476039
+Evaluation,large,626,Both standardized,sdxl,object_removal,605,2,0.9664536741214057
+Evaluation,large,626,Both standardized,flux_fill,class_retaining,588,1,0.939297124600639
+Evaluation,large,626,Both standardized,flux_fill,class_changing,598,2,0.9552715654952076
+Evaluation,large,626,Both standardized,flux_fill,color_change,599,3,0.9568690095846646
+Evaluation,large,626,Both standardized,flux_fill,material_change,597,3,0.9536741214057508
+Evaluation,large,626,Both standardized,flux_fill,pattern_change,595,3,0.950479233226837
+Evaluation,large,626,Both standardized,flux_fill,object_removal,587,3,0.9376996805111821
+Evaluation,large,626,Both standardized,none,blur_s1,221,3,0.35303514376996803
+Evaluation,large,626,Both standardized,none,blur_s2,351,1,0.560702875399361
+Evaluation,large,626,Both standardized,none,blur_s4,398,1,0.6357827476038339
+Evaluation,large,626,Both standardized,none,noise_s2,367,4,0.5862619808306709
+Evaluation,large,626,Both standardized,none,noise_s5,324,5,0.5175718849840255
+Evaluation,large,626,Both standardized,none,noise_s10,318,3,0.5079872204472844
+Evaluation,large,626,Both standardized,none,jpeg_q95,505,4,0.8067092651757188
+Evaluation,large,626,Both standardized,none,jpeg_q75,501,3,0.8003194888178914
+Evaluation,large,626,Both standardized,none,jpeg_q50,398,4,0.6357827476038339
+Evaluation,large,626,Both standardized,none,noise_s50,279,2,0.44568690095846647
+Evaluation,large,626,Both standardized,none,noise_s255,39,1,0.06230031948881789

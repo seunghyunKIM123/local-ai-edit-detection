@@ -1,0 +1,1122 @@
+{
+  "p0001": {
+    "class_retaining": "A photograph of a tv in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a framed painting in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a tv with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a tv made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a tv with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0002": {
+    "class_retaining": "A photograph of a chair in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a stool in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a chair painted vivid blue in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a chair made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a chair with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0003": {
+    "class_retaining": "A photograph of a stop sign in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a round speed-limit sign in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a stop sign with a vivid blue face in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a stop sign made of weathered wood in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a stop sign with a black-and-white striped surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0004": {
+    "class_retaining": "A photograph of a teddy bear in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a toy rabbit in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a teddy bear with vivid blue fur in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a teddy bear made of polished bronze in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a teddy bear with black-and-white checkered fabric in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0005": {
+    "class_retaining": "A photograph of a person in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a humanoid robot in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a person wearing vivid blue clothing in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a person wearing shiny metallic-fabric clothing in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a person wearing black-and-white checkered clothing in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0006": {
+    "class_retaining": "A photograph of a refrigerator in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a cabinet in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a refrigerator with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a refrigerator made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a refrigerator with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0007": {
+    "class_retaining": "A photograph of a bowl in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a basket in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bowl with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bowl made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bowl with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0008": {
+    "class_retaining": "A photograph of a keyboard in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a typewriter in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a keyboard with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a keyboard made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a keyboard with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0009": {
+    "class_retaining": "A photograph of a car in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a van in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a car with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a car made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a car with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0010": {
+    "class_retaining": "A photograph of an apple in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of an orange in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of an apple with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of an apple made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of an apple with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0011": {
+    "class_retaining": "A photograph of a wine glass in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a goblet in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a wine glass with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a wine glass made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a wine glass with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0012": {
+    "class_retaining": "A photograph of a cup in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bottle in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cup with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cup made of polished stainless steel in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cup with red polka dots on a white exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0013": {
+    "class_retaining": "A photograph of a banana in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a carrot in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a banana with vivid blue skin in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a banana made of glossy plastic in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a banana with black-and-white striped skin in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0014": {
+    "class_retaining": "A photograph of a toilet in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of an armchair in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a toilet with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a toilet made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a toilet with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0015": {
+    "class_retaining": "A photograph of a broccoli in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a cauliflower in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a broccoli with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a broccoli made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a broccoli with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0016": {
+    "class_retaining": "A photograph of a skateboard in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a scooter in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a skateboard with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a skateboard made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a skateboard with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0017": {
+    "class_retaining": "A photograph of a cat in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a dog in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cat with vivid blue fur in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cat made of polished bronze in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cat with black-and-white striped fur in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0018": {
+    "class_retaining": "A photograph of a pair of scissors in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a pair of pliers in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a pair of scissors with vivid blue handles in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a pair of scissors made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a pair of scissors with black-and-white striped handles in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0019": {
+    "class_retaining": "A photograph of an airplane in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a helicopter in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of an airplane with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of an airplane made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of an airplane with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0020": {
+    "class_retaining": "A photograph of a sheep in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a goat in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sheep with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sheep made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sheep with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0021": {
+    "class_retaining": "A photograph of a banana along the left side of a fruit bowl beside other fruit. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a carrot along the left side of a fruit bowl beside other fruit. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a banana with vivid blue skin along the left side of a fruit bowl beside other fruit. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a banana made of glossy plastic along the left side of a fruit bowl beside other fruit. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a banana with black-and-white striped skin along the left side of a fruit bowl beside other fruit. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0022": {
+    "class_retaining": "A photograph of a tie in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a scarf in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a tie with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a tie made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a tie with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0023": {
+    "class_retaining": "A photograph of a frisbee in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a plate in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a frisbee with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a frisbee made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a frisbee with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0024": {
+    "class_retaining": "A photograph of a truck in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a van in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a truck with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a truck made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a truck with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0025": {
+    "class_retaining": "A photograph of a kite in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a balloon in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a kite with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a kite made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a kite with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0026": {
+    "class_retaining": "A photograph of a bed in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a couch in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bed with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bed made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bed with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0027": {
+    "class_retaining": "A photograph of a motorcycle in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bicycle in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a motorcycle with a vivid purple body in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a motorcycle with a polished copper body in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a motorcycle with a black-and-white checkered body in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0028": {
+    "class_retaining": "A photograph of a vase in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bottle in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a vase with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a vase made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a vase with red polka dots on a white exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0029": {
+    "class_retaining": "A photograph of a pizza in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a pie in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a pizza with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a pizza made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a pizza with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0030": {
+    "class_retaining": "A photograph of a hot dog in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a sandwich in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a hot dog with a vivid blue bun in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a hot dog made of glossy plastic in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a hot dog with black-and-white stripes on the bun in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0031": {
+    "class_retaining": "A photograph of a couch in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bench in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a couch with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a couch made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a couch with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0032": {
+    "class_retaining": "A photograph of a handbag in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a backpack in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a handbag with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a handbag made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a handbag with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0033": {
+    "class_retaining": "A photograph of a zebra in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a zebra with vivid blue fur in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a zebra made of polished bronze in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a zebra with white polka dots on a black coat in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0034": {
+    "class_retaining": "A photograph of a laptop in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a typewriter in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a laptop with a vivid purple casing in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a laptop with a wooden casing in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a laptop with a black-and-white checkered casing in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0035": {
+    "class_retaining": "A photograph of a dining table in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a desk in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a dining table with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a dining table made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a dining table with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0036": {
+    "class_retaining": "A photograph of a train in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bus in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a train with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a train made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a train with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0037": {
+    "class_retaining": "A photograph of a sandwich in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a hamburger in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sandwich with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sandwich made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sandwich with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0038": {
+    "class_retaining": "A photograph of a spoon in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a fork in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a spoon with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a spoon made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a spoon with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0039": {
+    "class_retaining": "A photograph of a traffic light in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a street lamp in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a traffic light with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a traffic light made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a traffic light with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0040": {
+    "class_retaining": "A photograph of a bus in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a tram in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bus with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bus made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bus with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0041": {
+    "class_retaining": "A photograph of a surfboard in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a snowboard in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a surfboard with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a surfboard made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a surfboard with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0042": {
+    "class_retaining": "A photograph of a fire hydrant in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a parking meter in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a fire hydrant painted vivid turquoise in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a fire hydrant made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a fire hydrant with a black-and-white striped surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0043": {
+    "class_retaining": "A photograph of a bird in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a cat in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bird with vivid blue feathers in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bird made of polished bronze in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bird with black-and-white striped feathers in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0044": {
+    "class_retaining": "A photograph of a cell phone in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a remote control in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cell phone with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cell phone made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cell phone with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0045": {
+    "class_retaining": "A photograph of the head and neck of a giraffe in front of leafy trees. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of the head and neck of a horse in front of leafy trees. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of the head and neck of a giraffe with vivid blue fur in front of leafy trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of the head and neck of a giraffe made of polished bronze in front of leafy trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of the head and neck of a giraffe with black-and-white striped fur in front of leafy trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0046": {
+    "class_retaining": "A photograph of a horse in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a zebra in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a horse with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a horse made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a horse with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0047": {
+    "class_retaining": "A photograph of a bear in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a gorilla in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bear with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bear made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bear with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0048": {
+    "class_retaining": "A photograph of an umbrella in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a parasol in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of an umbrella with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of an umbrella made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of an umbrella with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0049": {
+    "class_retaining": "A photograph of a dog in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a cat in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a dog with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a dog made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a dog with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0050": {
+    "class_retaining": "A photograph of a giraffe standing beside a low wall and trees. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse standing beside a low wall and trees. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a giraffe with vivid blue fur standing beside a low wall and trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a giraffe made of polished bronze standing beside a low wall and trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a giraffe with black-and-white striped fur standing beside a low wall and trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0051": {
+    "class_retaining": "A photograph of a carrot in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a banana in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a carrot with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a carrot made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a carrot with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0052": {
+    "class_retaining": "A photograph of a backpack in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a handbag in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a backpack with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a backpack made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a backpack with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0053": {
+    "class_retaining": "A photograph of an elephant in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a rhinoceros in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of an elephant with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of an elephant made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of an elephant with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0054": {
+    "class_retaining": "A photograph of a remote in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a mobile phone in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a remote with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a remote made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a remote with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0055": {
+    "class_retaining": "A photograph of a suitcase in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a backpack in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a suitcase with a vivid purple exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a suitcase made of polished aluminum in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a suitcase with a black-and-white checkered exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0056": {
+    "class_retaining": "A photograph of a knife in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a fork in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a knife with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a knife made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a knife with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0057": {
+    "class_retaining": "A photograph of a sink in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a woven basket in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sink with a vivid blue basin in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sink made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sink with a black-and-white checkered basin in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0058": {
+    "class_retaining": "A photograph of a pair of skis in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a snowboard in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a pair of skis with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a pair of skis made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a pair of skis with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0059": {
+    "class_retaining": "A photograph of a bench in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a couch in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bench painted vivid blue in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bench made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bench with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0060": {
+    "class_retaining": "A photograph of a clock in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a wall mirror in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a clock with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a clock made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a clock with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0061": {
+    "class_retaining": "A photograph of an oven in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a cabinet in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of an oven with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of an oven made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of an oven with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0062": {
+    "class_retaining": "A photograph of a giraffe in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a giraffe with vivid blue fur in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a giraffe made of polished bronze in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a giraffe with black-and-white striped fur in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0063": {
+    "class_retaining": "A photograph of a parking meter in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a fire hydrant in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a parking meter with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a parking meter made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a parking meter with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0064": {
+    "class_retaining": "A photograph of a book in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a tablet computer in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a book with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a book made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a book with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0065": {
+    "class_retaining": "A photograph of a boat in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a canoe in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a boat with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a boat made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a boat with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0066": {
+    "class_retaining": "A photograph of a cow in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cow with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cow made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cow with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0067": {
+    "class_retaining": "A photograph of a potted plant in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a flower bouquet in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a potted plant with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a potted plant made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a potted plant with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0068": {
+    "class_retaining": "A photograph of a tennis racket in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a badminton racket in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a tennis racket with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a tennis racket made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a tennis racket with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0069": {
+    "class_retaining": "A photograph of a fork in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a spoon in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a fork with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a fork made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a fork with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0070": {
+    "class_retaining": "A photograph of a cake in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a sandwich in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cake with vivid blue frosting in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cake made of glossy plastic in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cake with black-and-white checkered frosting in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0071": {
+    "class_retaining": "A photograph of a bottle in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a vase in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bottle with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bottle made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bottle with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0072": {
+    "class_retaining": "A photograph of an orange in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of an apple in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of an orange with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of an orange made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of an orange with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0073": {
+    "class_retaining": "A photograph of a baseball bat in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a tennis racket in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a baseball bat with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a baseball bat made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a baseball bat with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0074": {
+    "class_retaining": "A photograph of a mouse in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a remote control in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a mouse with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a mouse made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a mouse with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0075": {
+    "class_retaining": "A photograph of a bench beneath a seated person in a wooded outdoor area. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a couch beneath a seated person in a wooded outdoor area. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bench painted vivid blue beneath a seated person in a wooded outdoor area. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bench made of polished copper beneath a seated person in a wooded outdoor area. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bench with a black-and-white checkered surface beneath a seated person in a wooded outdoor area. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0076": {
+    "class_retaining": "A photograph of a bicycle in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a motorcycle in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bicycle with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bicycle made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bicycle with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0077": {
+    "class_retaining": "A photograph of a slice of cake on a plate held by a person indoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a sandwich on a plate held by a person indoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a slice of cake with vivid blue frosting on a plate held by a person indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a slice of cake made of glossy plastic on a plate held by a person indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a slice of cake with black-and-white checkered frosting on a plate held by a person indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0078": {
+    "class_retaining": "A photograph of a donut in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bagel in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a donut with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a donut made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a donut with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0079": {
+    "class_retaining": "A photograph of a snowboard in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a surfboard in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a snowboard with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a snowboard made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a snowboard with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0080": {
+    "class_retaining": "A photograph of a fire hydrant on grass beside leafy shrubs outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a parking meter on grass beside leafy shrubs outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a fire hydrant painted vivid turquoise on grass beside leafy shrubs outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a fire hydrant made of polished copper on grass beside leafy shrubs outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a fire hydrant with a black-and-white striped surface on grass beside leafy shrubs outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0081": {
+    "class_retaining": "A photograph of a teddy bear outside a toy shop beside a display window. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a toy rabbit outside a toy shop beside a display window. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a teddy bear with vivid blue fur outside a toy shop beside a display window. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a teddy bear made of polished bronze outside a toy shop beside a display window. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a teddy bear with black-and-white checkered fabric outside a toy shop beside a display window. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0082": {
+    "class_retaining": "A photograph of a stop sign on a pole near buildings. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a round speed-limit sign on a pole near buildings. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a stop sign with a vivid blue face on a pole near buildings. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a stop sign made of weathered wood on a pole near buildings. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a stop sign with a black-and-white striped surface on a pole near buildings. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0083": {
+    "class_retaining": "A photograph of a stop sign below a street-name sign against a blue sky. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a round speed-limit sign below a street-name sign against a blue sky. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a stop sign with a vivid blue face below a street-name sign against a blue sky. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a stop sign made of weathered wood below a street-name sign against a blue sky. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a stop sign with a black-and-white striped surface below a street-name sign against a blue sky. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0084": {
+    "class_retaining": "A photograph of a baseball glove in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a boxing glove in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a baseball glove with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a baseball glove made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a baseball glove with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0085": {
+    "class_retaining": "A photograph of a sink against a tiled bathroom wall. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a woven basket against a tiled bathroom wall. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sink with a vivid blue basin against a tiled bathroom wall. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sink made of polished copper against a tiled bathroom wall. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sink with a black-and-white checkered basin against a tiled bathroom wall. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0086": {
+    "class_retaining": "A black-and-white photograph of a person on a crowded city sidewalk beside a road. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A black-and-white photograph of a humanoid robot on a crowded city sidewalk beside a road. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A black-and-white photograph of a person with a pale gray surface on a crowded city sidewalk beside a road. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A black-and-white photograph of a person wearing shiny metallic-fabric clothing on a crowded city sidewalk beside a road. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A black-and-white photograph of a person wearing black-and-white checkered clothing on a crowded city sidewalk beside a road. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A black-and-white photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0087": {
+    "class_retaining": "A photograph of a pair of scissors beside a baking pan on a wooden worktop. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a pair of pliers beside a baking pan on a wooden worktop. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a pair of scissors with vivid blue handles beside a baking pan on a wooden worktop. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a pair of scissors made of polished copper beside a baking pan on a wooden worktop. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a pair of scissors with black-and-white striped handles beside a baking pan on a wooden worktop. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0088": {
+    "class_retaining": "A photograph of a cat lying on a sunlit windowsill. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a dog lying on a sunlit windowsill. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cat with vivid blue fur lying on a sunlit windowsill. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cat made of polished bronze lying on a sunlit windowsill. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cat with black-and-white striped fur lying on a sunlit windowsill. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0089": {
+    "class_retaining": "A photograph of a toothbrush in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a paintbrush in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a toothbrush with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a toothbrush made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a toothbrush with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0090": {
+    "class_retaining": "A photograph of a sports ball in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a pumpkin in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sports ball with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sports ball made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sports ball with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0091": {
+    "class_retaining": "A black-and-white photograph of a bench along a crowded sidewalk beneath a seated person. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A black-and-white photograph of a couch along a crowded sidewalk beneath a seated person. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A black-and-white photograph of a bench with a pale gray surface along a crowded sidewalk beneath a seated person. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A black-and-white photograph of a bench made of polished copper along a crowded sidewalk beneath a seated person. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A black-and-white photograph of a bench with a black-and-white checkered surface along a crowded sidewalk beneath a seated person. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A black-and-white photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0092": {
+    "class_retaining": "A photograph of a cat sitting on a wooden floor beside another animal. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a dog sitting on a wooden floor beside another animal. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cat with vivid blue fur sitting on a wooden floor beside another animal. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cat made of polished bronze sitting on a wooden floor beside another animal. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cat with black-and-white striped fur sitting on a wooden floor beside another animal. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0093": {
+    "class_retaining": "A photograph of a human hand holding a peeled banana. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a robotic hand holding a peeled banana. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a human hand wearing a vivid blue glove holding a peeled banana. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a human hand wearing a shiny metallic-fabric glove holding a peeled banana. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a human hand wearing a black-and-white checkered glove holding a peeled banana. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0094": {
+    "class_retaining": "A photograph of a fire hydrant in the foreground on a sunlit city sidewalk. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a parking meter in the foreground on a sunlit city sidewalk. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a fire hydrant painted vivid turquoise in the foreground on a sunlit city sidewalk. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a fire hydrant made of polished copper in the foreground on a sunlit city sidewalk. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a fire hydrant with a black-and-white striped surface in the foreground on a sunlit city sidewalk. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0095": {
+    "class_retaining": "A photograph of a microwave in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a toaster oven in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a microwave with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a microwave made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a microwave with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0096": {
+    "class_retaining": "A photograph of a cat standing beside a toilet in a bathroom. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a dog standing beside a toilet in a bathroom. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cat with vivid blue fur standing beside a toilet in a bathroom. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cat made of polished bronze standing beside a toilet in a bathroom. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cat with black-and-white striped fur standing beside a toilet in a bathroom. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0097": {
+    "class_retaining": "A photograph of a stop sign beside a city street at dusk. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a round speed-limit sign beside a city street at dusk. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a stop sign with a vivid blue face beside a city street at dusk. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a stop sign made of weathered wood beside a city street at dusk. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a stop sign with a black-and-white striped surface beside a city street at dusk. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0098": {
+    "class_retaining": "A photograph of a chair beside a bed in a hotel room. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a stool beside a bed in a hotel room. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a chair painted vivid blue beside a bed in a hotel room. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a chair made of polished copper beside a bed in a hotel room. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a chair with a black-and-white checkered surface beside a bed in a hotel room. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0099": {
+    "class_retaining": "A black-and-white photograph of a motorcycle parked beside other motorcycles. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A black-and-white photograph of a bicycle parked beside other motorcycles. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A black-and-white photograph of a motorcycle with a pale gray surface parked beside other motorcycles. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A black-and-white photograph of a motorcycle with a polished copper body parked beside other motorcycles. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A black-and-white photograph of a motorcycle with a black-and-white checkered body parked beside other motorcycles. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A black-and-white photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0100": {
+    "class_retaining": "A photograph of a toaster in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a radio in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a toaster with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a toaster made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a toaster with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0101": {
+    "class_retaining": "A photograph of a zebra partly hidden among other grazing animals near rocks and trees. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse partly hidden among other grazing animals near rocks and trees. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a zebra with vivid blue fur partly hidden among other grazing animals near rocks and trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a zebra made of polished bronze partly hidden among other grazing animals near rocks and trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a zebra with white polka dots on a black coat partly hidden among other grazing animals near rocks and trees. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0102": {
+    "class_retaining": "A photograph of a hot dog wrapped in clear plastic on a meal tray. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a sandwich wrapped in clear plastic on a meal tray. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a hot dog with a vivid blue bun wrapped in clear plastic on a meal tray. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a hot dog made of glossy plastic wrapped in clear plastic on a meal tray. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a hot dog with black-and-white stripes on the bun wrapped in clear plastic on a meal tray. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0103": {
+    "class_retaining": "A photograph of a cake on the front-left side of a bakery display among other pastries. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a sandwich on the front-left side of a bakery display among other pastries. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cake with vivid blue frosting on the front-left side of a bakery display among other pastries. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cake made of glossy plastic on the front-left side of a bakery display among other pastries. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cake with black-and-white checkered frosting on the front-left side of a bakery display among other pastries. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0104": {
+    "class_retaining": "A photograph of the back of a laptop behind another computer screen indoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of the back of a typewriter behind another computer screen indoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of the back of a laptop with a vivid purple casing behind another computer screen indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of the back of a laptop with a wooden casing behind another computer screen indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of the back of a laptop with a black-and-white checkered casing behind another computer screen indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0105": {
+    "class_retaining": "A photograph of a giraffe standing in a dry grassy enclosure. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse standing in a dry grassy enclosure. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a giraffe with vivid blue fur standing in a dry grassy enclosure. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a giraffe made of polished bronze standing in a dry grassy enclosure. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a giraffe with black-and-white striped fur standing in a dry grassy enclosure. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0106": {
+    "class_retaining": "A photograph of a suitcase beside a standing person among other luggage on a street. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a backpack beside a standing person among other luggage on a street. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a suitcase with a vivid purple exterior beside a standing person among other luggage on a street. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a suitcase made of polished aluminum beside a standing person among other luggage on a street. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a suitcase with a black-and-white checkered exterior beside a standing person among other luggage on a street. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0107": {
+    "class_retaining": "A photograph of a cup in the left foreground of a restaurant table beside a plate of food. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bottle in the left foreground of a restaurant table beside a plate of food. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cup with a vivid blue exterior in the left foreground of a restaurant table beside a plate of food. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cup made of polished stainless steel in the left foreground of a restaurant table beside a plate of food. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cup with red polka dots on a white exterior in the left foreground of a restaurant table beside a plate of food. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0108": {
+    "class_retaining": "A photograph of a suitcase at the bottom of a luggage stack beside a standing person. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a backpack at the bottom of a luggage stack beside a standing person. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a suitcase with a vivid purple exterior at the bottom of a luggage stack beside a standing person. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a suitcase made of polished aluminum at the bottom of a luggage stack beside a standing person. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a suitcase with a black-and-white checkered exterior at the bottom of a luggage stack beside a standing person. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0109": {
+    "class_retaining": "A photograph of a teddy bear among stuffed animals in a shop display. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a toy rabbit among stuffed animals in a shop display. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a teddy bear with vivid blue fur among stuffed animals in a shop display. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a teddy bear made of polished bronze among stuffed animals in a shop display. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a teddy bear with black-and-white checkered fabric among stuffed animals in a shop display. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0110": {
+    "class_retaining": "A photograph of a hair drier in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of an electric drill in the existing scene. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a hair drier with a vivid blue exterior in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a hair drier made of polished copper in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a hair drier with a black-and-white checkered surface in the existing scene. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0111": {
+    "class_retaining": "A photograph of a suitcase lying on dirt and grass outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a backpack lying on dirt and grass outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a suitcase with a vivid purple exterior lying on dirt and grass outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a suitcase made of polished aluminum lying on dirt and grass outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a suitcase with a black-and-white checkered exterior lying on dirt and grass outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0112": {
+    "class_retaining": "A photograph of a sink against the wall of a dim bathroom beside other fixtures. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a woven basket against the wall of a dim bathroom beside other fixtures. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sink with a vivid blue basin against the wall of a dim bathroom beside other fixtures. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sink made of polished copper against the wall of a dim bathroom beside other fixtures. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sink with a black-and-white checkered basin against the wall of a dim bathroom beside other fixtures. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0113": {
+    "class_retaining": "A photograph of a sink on the left side of a bathroom vanity. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a woven basket on the left side of a bathroom vanity. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sink with a vivid blue basin on the left side of a bathroom vanity. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sink made of polished copper on the left side of a bathroom vanity. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sink with a black-and-white checkered basin on the left side of a bathroom vanity. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0114": {
+    "class_retaining": "A photograph of a cup on a table behind a plate with a doughnut and beside a small toy. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bottle on a table behind a plate with a doughnut and beside a small toy. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cup with a vivid blue exterior on a table behind a plate with a doughnut and beside a small toy. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cup made of polished stainless steel on a table behind a plate with a doughnut and beside a small toy. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cup with red polka dots on a white exterior on a table behind a plate with a doughnut and beside a small toy. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0115": {
+    "class_retaining": "A photograph of the visible blades of scissors among pink-handled scissors on a dark display. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of the visible jaws of pliers among pink-handled scissors on a dark display. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of the visible blades of scissors painted vivid blue among pink-handled scissors on a dark display. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of the visible blades of scissors made of polished copper among pink-handled scissors on a dark display. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of the visible blades of scissors with black-and-white stripes among pink-handled scissors on a dark display. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0116": {
+    "class_retaining": "A photograph of a bird partly hidden behind a hanging feeder outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a cat partly hidden behind a hanging feeder outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bird with vivid blue feathers partly hidden behind a hanging feeder outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bird made of polished bronze partly hidden behind a hanging feeder outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bird with black-and-white striped feathers partly hidden behind a hanging feeder outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0117": {
+    "class_retaining": "A photograph of a teddy bear on a display table among other stuffed animals. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a toy rabbit on a display table among other stuffed animals. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a teddy bear with vivid blue fur on a display table among other stuffed animals. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a teddy bear made of polished bronze on a display table among other stuffed animals. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a teddy bear with black-and-white checkered fabric on a display table among other stuffed animals. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0118": {
+    "class_retaining": "A photograph of a vase among other decorative containers and flowers on a display shelf. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bottle among other decorative containers and flowers on a display shelf. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a vase with a vivid blue exterior among other decorative containers and flowers on a display shelf. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a vase made of polished copper among other decorative containers and flowers on a display shelf. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a vase with red polka dots on a white exterior among other decorative containers and flowers on a display shelf. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0119": {
+    "class_retaining": "A photograph of a bird at the surface of a pond beside another animal. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a cat at the surface of a pond beside another animal. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bird with vivid blue feathers at the surface of a pond beside another animal. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bird made of polished bronze at the surface of a pond beside another animal. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bird with black-and-white striped feathers at the surface of a pond beside another animal. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0120": {
+    "class_retaining": "A photograph of a cupcake on a small plate on a wooden table. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a sandwich on a small plate on a wooden table. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a cupcake with vivid blue frosting on a small plate on a wooden table. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a cupcake made of glossy plastic on a small plate on a wooden table. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a cupcake with black-and-white checkered frosting on a small plate on a wooden table. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0121": {
+    "class_retaining": "A photograph of a sausage on a plate beside bread and sliced tomatoes. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a small sandwich on a plate beside bread and sliced tomatoes. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sausage with a vivid blue surface on a plate beside bread and sliced tomatoes. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sausage made of glossy plastic on a plate beside bread and sliced tomatoes. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sausage with black-and-white stripes on a plate beside bread and sliced tomatoes. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0122": {
+    "class_retaining": "A photograph of a bunch of bananas at the front of a large produce load carried through a market. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bunch of carrots at the front of a large produce load carried through a market. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bunch of bananas with vivid blue skin at the front of a large produce load carried through a market. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bunch of bananas made of glossy plastic at the front of a large produce load carried through a market. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bunch of bananas with black-and-white striped skin at the front of a large produce load carried through a market. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0123": {
+    "class_retaining": "A photograph of a chair behind children holding decorated food. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a stool behind children holding decorated food. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a chair painted vivid blue behind children holding decorated food. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a chair made of polished copper behind children holding decorated food. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a chair with a black-and-white checkered surface behind children holding decorated food. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0124": {
+    "class_retaining": "A photograph of a laptop being used by a seated person outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a typewriter being used by a seated person outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a laptop with a vivid purple casing being used by a seated person outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a laptop with a wooden casing being used by a seated person outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a laptop with a black-and-white checkered casing being used by a seated person outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0125": {
+    "class_retaining": "A photograph of banana slices on a waffle beside other fruit and a small white cup. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of carrot slices on a waffle beside other fruit and a small white cup. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of banana slices with vivid blue skin on a waffle beside other fruit and a small white cup. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of banana slices made of glossy plastic on a waffle beside other fruit and a small white cup. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of banana slices with black-and-white striped skin on a waffle beside other fruit and a small white cup. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0126": {
+    "class_retaining": "A photograph of a covered motorcycle parked along a sidewalk among other motorcycles. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a covered bicycle parked along a sidewalk among other motorcycles. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a covered motorcycle with a vivid purple body parked along a sidewalk among other motorcycles. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a covered motorcycle with a polished copper body parked along a sidewalk among other motorcycles. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a covered motorcycle with a black-and-white checkered body parked along a sidewalk among other motorcycles. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0127": {
+    "class_retaining": "A photograph of a chair beneath a seated person at an outdoor cafe. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a stool beneath a seated person at an outdoor cafe. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a chair painted vivid blue beneath a seated person at an outdoor cafe. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a chair made of polished copper beneath a seated person at an outdoor cafe. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a chair with a black-and-white checkered surface beneath a seated person at an outdoor cafe. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0128": {
+    "class_retaining": "A photograph of a person standing at a kitchen counter behind a child. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a humanoid robot standing at a kitchen counter behind a child. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a person wearing vivid blue clothing standing at a kitchen counter behind a child. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a person wearing shiny metallic-fabric clothing standing at a kitchen counter behind a child. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a person wearing black-and-white checkered clothing standing at a kitchen counter behind a child. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0129": {
+    "class_retaining": "A photograph of the back of a laptop in front of a person indoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of the back of a typewriter in front of a person indoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of the back of a laptop with a vivid purple casing in front of a person indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of the back of a laptop with a wooden casing in front of a person indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of the back of a laptop with a black-and-white checkered casing in front of a person indoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0130": {
+    "class_retaining": "A photograph of a zebra in the foreground beside another animal outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse in the foreground beside another animal outdoors. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a zebra with vivid blue fur in the foreground beside another animal outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a zebra made of polished bronze in the foreground beside another animal outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a zebra with white polka dots on a black coat in the foreground beside another animal outdoors. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0131": {
+    "class_retaining": "A photograph of the visible legs of a bird at the upper-right edge of a photograph on dusty ground. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of the visible legs of a cat at the upper-right edge of a photograph on dusty ground. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of the visible legs of a bird with vivid blue feathers at the upper-right edge of a photograph on dusty ground. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of the visible legs of a bird made of polished bronze at the upper-right edge of a photograph on dusty ground. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of the visible legs of a bird with black-and-white striped feathers at the upper-right edge of a photograph on dusty ground. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0132": {
+    "class_retaining": "A photograph of a motorcycle on a runway beneath an airborne biplane. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bicycle on a runway beneath an airborne biplane. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a motorcycle with a vivid purple body on a runway beneath an airborne biplane. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a motorcycle with a polished copper body on a runway beneath an airborne biplane. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a motorcycle with a black-and-white checkered body on a runway beneath an airborne biplane. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0133": {
+    "class_retaining": "A photograph of a zebra grazing on grass near shrubs and a body of water. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a horse grazing on grass near shrubs and a body of water. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a zebra with vivid blue fur grazing on grass near shrubs and a body of water. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a zebra made of polished bronze grazing on grass near shrubs and a body of water. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a zebra with white polka dots on a black coat grazing on grass near shrubs and a body of water. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0134": {
+    "class_retaining": "A photograph of a vase holding flowers in front of a pale wall. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bottle holding flowers in front of a pale wall. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a vase with a vivid blue exterior holding flowers in front of a pale wall. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a vase made of polished copper holding flowers in front of a pale wall. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a vase with red polka dots on a white exterior holding flowers in front of a pale wall. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0135": {
+    "class_retaining": "A photograph of the visible bottom of a cup cropped by the top edge of a restaurant-table photograph, behind a plate of food. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of the visible bottom of a bottle cropped by the top edge of a restaurant-table photograph, behind a plate of food. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of the visible bottom of a cup with a vivid blue exterior cropped by the top edge of a restaurant-table photograph, behind a plate of food. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of the visible bottom of a cup made of polished stainless steel cropped by the top edge of a restaurant-table photograph, behind a plate of food. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of the visible bottom of a cup with red polka dots on a white exterior cropped by the top edge of a restaurant-table photograph, behind a plate of food. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0136": {
+    "class_retaining": "A photograph of a sausage in pastry among baked goods in a bakery display. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a sandwich among baked goods in a bakery display. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a sausage in pastry with a vivid blue bun among baked goods in a bakery display. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a sausage in pastry made of glossy plastic among baked goods in a bakery display. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a sausage in pastry with black-and-white stripes on the bun among baked goods in a bakery display. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0137": {
+    "class_retaining": "A photograph of the visible handle of scissors beside markers on a tabletop. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of the visible handle of pliers beside markers on a tabletop. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of the visible handle of scissors with vivid blue handles beside markers on a tabletop. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of the visible handle of scissors made of polished copper beside markers on a tabletop. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of the visible handle of scissors with black-and-white striped handles beside markers on a tabletop. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0138": {
+    "class_retaining": "A photograph of a bench behind a baseball player beside a chain-link fence. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a couch behind a baseball player beside a chain-link fence. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a bench painted vivid blue behind a baseball player beside a chain-link fence. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a bench made of polished copper behind a baseball player beside a chain-link fence. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a bench with a black-and-white checkered surface behind a baseball player beside a chain-link fence. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0139": {
+    "class_retaining": "A photograph of a fire hydrant on a city sidewalk, partly occluded by a person's hands. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a parking meter on a city sidewalk, partly occluded by a person's hands. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a fire hydrant painted vivid turquoise on a city sidewalk, partly occluded by a person's hands. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a fire hydrant made of polished copper on a city sidewalk, partly occluded by a person's hands. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a fire hydrant with a black-and-white striped surface on a city sidewalk, partly occluded by a person's hands. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  },
+  "p0140": {
+    "class_retaining": "A photograph of a vase holding flowers beside a wooden-framed window. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "class_changing": "A photograph of a bottle holding flowers beside a wooden-framed window. Consistent with the existing camera viewpoint, object scale, lighting, shadows, and focus.",
+    "color_change": "A photograph of a vase with a vivid blue exterior holding flowers beside a wooden-framed window. Matching the existing viewpoint, scale, lighting and focus.",
+    "material_change": "A photograph of a vase made of polished copper holding flowers beside a wooden-framed window. Matching the existing viewpoint, scale, lighting and focus.",
+    "pattern_change": "A photograph of a vase with red polka dots on a white exterior holding flowers beside a wooden-framed window. Matching the existing viewpoint, scale, lighting and focus.",
+    "object_removal": "A photograph of an uninterrupted continuation of the surrounding background, with matching textures, lighting, perspective and focus."
+  }
+}
