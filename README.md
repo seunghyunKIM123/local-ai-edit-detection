@@ -1,6 +1,6 @@
 # Understanding AI-Generated Image Detectors Through Controlled Image Edits
 
-## Environment
+## Setup
 
 ```bash
 python3.11 -m venv .venv
@@ -8,13 +8,13 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-## Reproduce the tables and figures
+## Tables and figures (CPU)
 
-Run `python -m local_edits report` to rebuild five CSV tables and two PDF plots in `outputs/paper/` from the included aggregates. This step runs on CPU.
+`python -m local_edits report` uses the included aggregates to write five CSV tables and two PDF plots to `outputs/paper/`.
 
-## Rerun the experiment from COCO
+## Full experiment (GPU)
 
-Use a CUDA GPU with BF16 support (tested on a 48 GB L40S). Download [COCO 2017](https://cocodataset.org/#download) so the data root contains `val2017/` and `annotations/instances_val2017.json`. Accept the [FLUX.1 Fill terms](https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev) before signing in.
+Use a BF16-capable CUDA GPU (tested on a 48 GB L40S). Place [COCO 2017](https://cocodataset.org/#download) `val2017/` and `annotations/instances_val2017.json` under one directory. Obtain [FLUX.1 Fill access](https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev).
 
 ```bash
 python -m pip install -r requirements-gpu.txt
@@ -23,4 +23,6 @@ python -m local_edits run --coco /path/to/coco
 python -m local_edits analyze
 ```
 
-To test one photograph first, append `--limit 1 --out runs/smoke` to `run`. The full run scores 85,680 images from 3,570 photographs. For parallel runs, use `--shard INDEX COUNT` with indices `0` through `COUNT-1` and a shared output directory. Run `analyze` once all shards finish to write `runs/full/report/`.
+- For a one-photo test, add `--limit 1 --out runs/smoke` to `run`.
+- For parallel jobs, add `--shard INDEX COUNT` (zero-based) to `run` and share the output directory.
+- Run `analyze` after all 3,570 photos finish. Results go to `runs/full/report/`.

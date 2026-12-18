@@ -11,5 +11,6 @@ sentencepiece==0.2.0
 protobuf==5.29.3
 lpips==0.1.4
 Pillow==11.1.0
+jpeglib==1.0.2
 pycocotools==2.0.11
 scipy==1.17.0

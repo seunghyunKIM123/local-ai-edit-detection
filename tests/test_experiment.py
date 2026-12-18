@@ -22,6 +22,7 @@ class BenchmarkTests(unittest.TestCase):
                          PROTOCOL["local_consistency"]["moments"]["fitting_reference_count"])
         for s in records:
             self.assertTrue(all(p.strip() for p in s.prompts.values()))
+            self.assertEqual(len(bytes.fromhex(s.decoded_rgb_sha256)), 32)
 
     def test_incomplete_run(self):
         with TemporaryDirectory() as directory:

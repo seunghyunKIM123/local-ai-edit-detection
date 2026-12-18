@@ -1,8 +1,10 @@
 """Construct the processed reference, object mask and 11 conventional edits."""
 import hashlib
-import io
 import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
+import jpeglib
 import numpy as np
 from PIL import Image
 from scipy.ndimage import gaussian_filter
@@ -21,6 +23,32 @@ def read_image(path):
         return im.convert("RGB")
 
 
+def read_jpeg(path):
+    # Pillow wheels can use a different JPEG decoder even at the same Pillow version.
+    with jpeglib.version(PROTOCOL["preprocessing"]["libjpeg_version"]):
+        pixels = jpeglib.read_spatial(str(path), out_color_space=jpeglib.JCS_RGB).spatial
+    return Image.fromarray(pixels)
+
+
+def read_source(coco, source):
+    image = read_jpeg(coco / "val2017" / f"{source.image_id:012d}.jpg")
+    if hashlib.sha256(image.tobytes()).hexdigest() != source.decoded_rgb_sha256:
+        raise ValueError(f"Unexpected RGB pixels for {source.name}. Check the COCO file and JPEG decoder.")
+    return image
+
+
+def jpeg_control(reference, quality):
+    # Use the original IJG encoder and the same chroma subsampling as the experiment.
+    subsampling = PROTOCOL["conventional_edits"]["jpeg"]["subsampling"]
+    with TemporaryDirectory() as tmp:
+        path = Path(tmp) / "control.jpg"
+        with jpeglib.version(PROTOCOL["preprocessing"]["libjpeg_version"]):
+            image = jpeglib.from_spatial(reference)
+            image.samp_factor = ("4:4:4", "4:2:2", "4:2:0")[subsampling]
+            image.write_spatial(str(path), qt=quality)
+        return np.asarray(read_jpeg(path))
+
+
 def load_annotations(coco):
     path = coco / "annotations" / "instances_val2017.json"
     if digest(path) != PROTOCOL["corpus"]["annotations_sha256"]:
@@ -33,7 +61,7 @@ def reference_and_mask(coco, source, annotation):
 
     if annotation["image_id"] != source.image_id or annotation["iscrowd"]:
         raise ValueError(f"Invalid instance for {source.name}.")
-    im = read_image(coco / "val2017" / f"{source.image_id:012d}.jpg")
+    im = read_source(coco, source)
     w, h = im.size
     polygons = annotation["segmentation"]
     rle = mask_api.merge(mask_api.frPyObjects(polygons, h, w))
@@ -70,10 +98,7 @@ def controls(reference, mask, sample_id):
         elif family == "noise":
             edited = pixels + value * field
         else:
-            buffer = io.BytesIO()
-            Image.fromarray(reference).save(buffer, "JPEG", quality=value,
-                                            subsampling=spec["jpeg"]["subsampling"])
-            edited = np.asarray(read_image(buffer))
+            edited = jpeg_control(reference, value)
         edited = np.rint(np.clip(edited, 0, 255)).astype(np.uint8)
         yield condition, composite(reference, edited, mask)
 

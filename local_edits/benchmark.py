@@ -53,6 +53,7 @@ class Source:
     split: str
     seed: int
     prompts: dict[str, str]
+    decoded_rgb_sha256: str
 
     @property
     def name(self):
@@ -63,7 +64,8 @@ def sources():
     prompts = json.loads((BENCHMARK / "prompts.json").read_text())
     rows = [
         Source(int(r["coco_image_id"]), int(r["annotation_id"]), r["area_bin"],
-               float(r["area_fraction"]), r["split"], int(r["seed"]), prompts[r["prompt_set"]])
+               float(r["area_fraction"]), r["split"], int(r["seed"]), prompts[r["prompt_set"]],
+               r["decoded_rgb_sha256"])
         for r in read_csv(BENCHMARK / "sources.csv")
     ]
     if (len(rows) != 3570 or len({r.image_id for r in rows}) != 3570

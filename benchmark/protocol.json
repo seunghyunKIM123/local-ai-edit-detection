@@ -32,6 +32,7 @@
   },
   "preprocessing": {
     "long_edge": 1024,
+    "libjpeg_version": "9e",
     "pad_multiple": 64,
     "mask_dilation_pixels": 0,
     "mask_feather_pixels": 0,
